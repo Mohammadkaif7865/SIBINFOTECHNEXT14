@@ -67,7 +67,7 @@ export default function WooCommerceSeoServices() {
       </title>
       <meta
         name="description"
-        content="Specialist WooCommerce SEO services in India. Platform-specific SEO for WordPress stores. Google Premier Partner. 18+ years. Get your free WooCommerce SEO audit."
+        content="Specialist WooCommerce SEO services in India since 2005. Platform-specific SEO for WordPress stores. Google Premier Partner. Get your free WooCommerce SEO audit."
       />
       <meta
         name="keywords"
@@ -85,7 +85,7 @@ export default function WooCommerceSeoServices() {
       />
       <meta
         property="og:description"
-        content="Specialist WooCommerce SEO services in India. Platform-specific SEO for WordPress stores. Google Premier Partner. 18+ years. Get your free WooCommerce SEO audit."
+        content="Specialist WooCommerce SEO services in India since 2005. Platform-specific SEO for WordPress stores. Google Premier Partner. Get your free WooCommerce SEO audit."
       />
       <meta
         property="og:image"
@@ -103,7 +103,7 @@ export default function WooCommerceSeoServices() {
       />
       <meta
         property="twitter:description"
-        content="Specialist WooCommerce SEO services in India. Platform-specific SEO for WordPress stores. Google Premier Partner. 18+ years. Get your free WooCommerce SEO audit."
+        content="Specialist WooCommerce SEO services in India since 2005. Platform-specific SEO for WordPress stores. Google Premier Partner. Get your free WooCommerce SEO audit."
       />
       <meta
         property="twitter:image"

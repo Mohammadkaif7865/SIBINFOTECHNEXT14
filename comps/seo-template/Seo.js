@@ -181,7 +181,7 @@ const Seo = () => {
         "Not self-claimed. Earned through certified performance, verified ad spend management, and consistent client results — placing SIB Infotech in the top 3% of all Google Partners in India.",
     },
     {
-      title: "20+ Years of Search Engine Optimization Expertise",
+      title: "Since 2005",
       description:
         "From keyword-based optimization in 2005 to AI Overviews and GEO in 2026 — SIB Infotech has adapted through every major Google algorithm update. This depth is rare among top SEO companies in India.",
     },
@@ -280,8 +280,7 @@ const Seo = () => {
                     maxWidth: "80%",
                   }}
                 >
-                  Google Premier Partner | Best SEO Agency in Mumbai | 20+ Years
-                  | 1000+ Brands Ranked Across 40+ Countries
+                  Google Partner | Since 2005 | 850+ clients across 40+ countries
                 </p>
                 <p
                   className="mt-2  mt-lg-3 text-white"
@@ -292,7 +291,7 @@ const Seo = () => {
                   SIB Infotech is the top SEO company in Mumbai, helping
                   businesses across Andheri, Bandra, BKC, Malad, Nariman Point,
                   Powai, and Thane rank higher on Google. As a Google Premier
-                  Partner with over 20 years of search engine optimization
+                  Partner with search engine optimization experience since 2005
                   experience, we deliver proven SEO strategies that increase
                   organic traffic, generate qualified leads, and drive
                   sustainable business growth.
@@ -802,7 +801,7 @@ const Seo = () => {
                         SEO challenges.
                       </td>
                       <td className="p-4">
-                        20+ years of real-world SEO experience. Adapted through
+                        real-world SEO experience since 2005. Adapted through
                         every major Google update since 2005. Battle-tested
                         strategies that consistently deliver.
                       </td>
@@ -880,7 +879,7 @@ const Seo = () => {
                 estate buyer searches differently from a SaaS founder. A patient
                 looking for a clinic searches differently from a shopper
                 browsing skincare. That is why our SEO strategies are never
-                copy-paste. Over the past 20 years, we have helped brands rank
+                copy-paste. Since 2005, we have helped brands rank
                 higher across nearly every industry. Here are the sectors we
                 serve.
               </p>

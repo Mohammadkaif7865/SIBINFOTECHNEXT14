@@ -417,10 +417,10 @@ export default function Footer() {
                   <i className="fa fa-mobile-alt pe-3 text_red"></i> Let's Talk
                 </p>
                 <Link
-                  href="tel:+91-92222-60000"
+                  href="tel:+919222260000"
                   className="sub_heading2 text-white my-3 d-inline-block"
                 >
-                  +91-92222-60000
+                  +91 92222 60000
                 </Link>
                 <div className="footerAiDiscovery">
                   <p className="footerAiHeading fontHeading">
@@ -707,7 +707,7 @@ export default function Footer() {
                     <ul>
                       <li>
                         <Link
-                          href="https://www.facebook.com/sibinfotech/"
+                          href="https://www.facebook.com/sibinfotech"
                           target="_blank"
                         >
                           <i className="fab fa-facebook-f"></i>
@@ -720,7 +720,7 @@ export default function Footer() {
                       </li>
                       <li>
                         <Link
-                          href="https://www.linkedin.com/company/sib-infotech/"
+                          href="https://www.linkedin.com/company/sibinfotech/"
                           target="_blank"
                         >
                           <i className="fab fa-linkedin-in"></i>
@@ -732,6 +732,14 @@ export default function Footer() {
                           target="_blank"
                         >
                           <i className="fab fa-youtube"></i>
+                        </Link>
+                      </li>
+                      <li>
+                        <Link
+                          href="https://www.instagram.com/sibinfotech"
+                          target="_blank"
+                        >
+                          <i className="fab fa-instagram"></i>
                         </Link>
                       </li>
                     </ul>
@@ -753,7 +761,7 @@ export default function Footer() {
                       Mumbai Office
                     </p>
                     <p className="mt-3">
-                      107, Orbit Premises, Mindspace Near Inorbit Mall, Malad
+                      107, Orbit Premises, Mindspace, Near Inorbit Mall, Malad
                       West, Mumbai, Maharashtra 400064
                     </p>
                     <p className="mt-2">
@@ -765,7 +773,7 @@ export default function Footer() {
                     </p>
                     <Link
                       className="btnTheme mt-4"
-                      href="https://www.google.com/maps?ll=19.177215,72.833803&z=14&t=m&hl=en&gl=IN&mapclient=embed&cid=10831579352190589026"
+                      href="https://www.google.com/maps?cid=10831579352190589026"
                       target="_blank"
                       rel="noreferrer"
                     >
@@ -787,7 +795,7 @@ export default function Footer() {
                       New Delhi Office
                     </p>
                     <p className="mt-3">
-                      First Floor, BF-21, Block BF, Tagore Garden, Tagore Garden Extension, New Delhi, Delhi, 110027
+                      First Floor, BF-21, Block BF, Tagore Garden, Tagore Garden Extension, New Delhi, Delhi 110027
                     </p>
                     <p className="mt-2">
                       Rating:{" "}
@@ -798,7 +806,7 @@ export default function Footer() {
                     </p>
                     <Link
                       className="btnTheme mt-4"
-                      href="https://www.google.com/maps?ll=28.631251,77.082649&z=16&t=m&hl=en&gl=IN&mapclient=embed&cid=9095562244807528693"
+                      href="https://www.google.com/maps?cid=9095562244807528693"
                       target="_blank"
                       rel="noreferrer"
                     >
@@ -846,14 +854,20 @@ export default function Footer() {
                 />
               </div>
               <div className="itemFooterLogo">
-                <Image
-                  className="w-100 h-auto"
-                  width={100}
+                <Link
+                  href="https://clutch.co/profile/sib-infotech"
+                  rel="noreferrer"
+                  target="_blank"
+                >
+                  <Image
+                    className="w-100 h-auto"
+                    width={100}
                     height={100}
                     quality={100}
                     alt="clutch Partner Company"
                     src="/assets/images/clutch.webp"
                   />
+                </Link>
                 </div>
                 <div className="itemFooterLogo">
                   <Image

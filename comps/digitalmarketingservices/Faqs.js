@@ -9,7 +9,7 @@ const Faqs = () => {
     {
       id: "faq1",
       question: "Why is SIB Infotech rated the best digital marketing company in India?",
-      answer: `<div className="accordion-body"><p>SIB Infotech is recognized among the best digital marketing companies in India due to our 18+ years of continuous operating excellence, official Google Premier Partner status (placing us in the top 3% of agencies nationwide), and a proven record of ranking over 1,000 brands across 40+ countries. We engineer custom, data-backed customer acquisition funnels that prioritize measurable Return on Investment (ROI) and lower Customer Acquisition Costs (CAC) rather than vanity impressions.</p></div>`,
+      answer: `<div className="accordion-body"><p>SIB Infotech is recognized among the best digital marketing companies in India due to our continuous operating excellence since 2005, official Google Premier Partner status (placing us in the top 3% of agencies nationwide), and a proven record of ranking over 1,000 brands across 40+ countries. We engineer custom, data-backed customer acquisition funnels that prioritize measurable Return on Investment (ROI) and lower Customer Acquisition Costs (CAC) rather than vanity impressions.</p></div>`,
     },
     {
       id: "faq2",

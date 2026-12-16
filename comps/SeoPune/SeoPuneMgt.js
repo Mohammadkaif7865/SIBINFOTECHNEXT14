@@ -63,7 +63,7 @@ const SeoPuneMgt = () => {
       description: "Ranked among the top 3% of Google Partners in India with direct access to beta features.",
     },
     {
-      title: "18+ Years of SEO Expertise",
+      title: "Since 2005",
       description: "Battle-tested through Panda, Penguin, Helpful Content, and AI Overview updates.",
     },
     {
@@ -107,7 +107,7 @@ const SeoPuneMgt = () => {
         "Earned through certified performance, verified ad spend management, and consistent client results — placing SIB Infotech in the top 3% of all Google Partners in India.",
     },
     {
-      title: "18+ Years of Search Engine Optimization Expertise",
+      title: "Since 2005",
       description:
         "From keyword-based optimization to AI Overviews and GEO in 2026 — SIB Infotech has adapted through every major Google algorithm update.",
     },
@@ -184,7 +184,7 @@ const SeoPuneMgt = () => {
     {
       id: "faq-pune-6",
       question: "What is the difference between hiring an SEO agency versus an in-house SEO?",
-      answer: `<p>An agency provides access to a full team of specialists, including technical SEOs, content writers, link builders, and analysts, for the cost of a single in-house hire. SIB Infotech brings 18 years of accumulated expertise, a proven methodology, and enterprise-grade tools to every Pune client engagement.</p>`,
+      answer: `<p>An agency provides access to a full team of specialists, including technical SEOs, content writers, link builders, and analysts, for the cost of a single in-house hire. Since 2005, SIB Infotech has brought proven methodology and enterprise-grade tools to every Pune client engagement.</p>`,
     },
   ];
 
@@ -201,10 +201,10 @@ const SeoPuneMgt = () => {
                   <span className="text_red fontWeight700">Pune</span> for IT Companies, Startups, and Growing Businesses
                 </h1>
                 <p className="small_heading fontWeight500 mt-2 text-white" style={{ maxWidth: "85%" }}>
-                  Google Premier Partner | 18+ Years Experience | Packages from Rs. 20,000/month
+                  Google Premier Partner | Since 2005 | Packages from Rs. 20,000/month
                 </p>
                 <p className="mt-2 mt-lg-3 text-white" style={{ maxWidth: "85%" }}>
-                  SIB Infotech is a Google Premier Partner digital marketing agency with 18+ years of experience. We help Pune businesses achieve page-1 Google rankings, generate qualified leads, and grow revenue through data-driven SEO strategies tailored to the Pune market.
+                  SIB Infotech is a Google Premier Partner digital marketing agency operating since 2005. We help Pune businesses achieve page-1 Google rankings, generate qualified leads, and grow revenue through data-driven SEO strategies tailored to the Pune market.
                 </p>
                 <div className="mt-4">
                   <Link href="/contact-us" className="btnThemeRed me-3">
@@ -266,7 +266,7 @@ const SeoPuneMgt = () => {
                 <span className="text_red">Technology & Business Hub</span>
               </h2>
               <p className="customText mt-3">
-                Pune is Maharashtra's technology and education hub, home to a rapidly growing ecosystem of IT companies, startups, manufacturing businesses, and consumer brands. As digital competition intensifies across every sector, Pune businesses need an SEO partner with the expertise to deliver real, measurable results. SIB Infotech is a Google Premier Partner with 18+ years of experience serving clients across India and internationally.
+                Pune is Maharashtra's technology and education hub, home to a rapidly growing ecosystem of IT companies, startups, manufacturing businesses, and consumer brands. As digital competition intensifies across every sector, Pune businesses need an SEO partner with the expertise to deliver real, measurable results. SIB Infotech is a Google Premier Partner serving clients across India and internationally since 2005.
               </p>
               <p className="customText mt-3">
                 With offices in Mumbai and Delhi and a client base spanning 40+ countries, SIB Infotech brings enterprise-grade SEO expertise to businesses of every size in Pune. Whether you are a startup in Pune's thriving IT ecosystem or an established brand looking to dominate local search, our team delivers measurable, durable rankings.
@@ -282,7 +282,7 @@ const SeoPuneMgt = () => {
                     <strong>Google Premier Partner:</strong> Top 3% agency tier in India.
                   </li>
                   <li className="mb-3">
-                    <strong>18+ Years Experience:</strong> Battle-tested strategies.
+                    <strong>Since 2005:</strong> Battle-tested strategies.
                   </li>
                   <li className="mb-3">
                     <strong>Specialized IT & Startup Focus:</strong> Tailored B2B keyword strategies.

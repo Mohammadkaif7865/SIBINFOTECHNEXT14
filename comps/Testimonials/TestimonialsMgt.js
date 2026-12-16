@@ -67,9 +67,9 @@ const TestimonialsMgt = () => {
         "From startups to enterprise brands, our clients across 40+ countries choose SIB Infotech for long-term digital growth partnerships.",
     },
     {
-      title: "18+ Years of Experience",
+      title: "Since 2005",
       description:
-        "Two decades of digital marketing, SEO, and web development expertise across every major industry vertical.",
+        "Digital marketing, SEO, and web development expertise since 2005 across every major industry vertical.",
     },
     {
       title: "Google Premier Partner",
@@ -97,7 +97,7 @@ const TestimonialsMgt = () => {
     {
       id: "faq-testimonials-3",
       question: "What do clients rate SIB Infotech?",
-      answer: `<p>SIB Infotech maintains a 5.0 average client rating across our Google, Clutch, Trustpilot, and GoodFirms profiles, built over 18+ years of delivering measurable digital marketing results.</p>`,
+      answer: `<p>SIB Infotech maintains a 5.0 average client rating across our Google, Clutch, Trustpilot, and GoodFirms profiles, built by delivering measurable digital marketing results since 2005.</p>`,
     },
     {
       id: "faq-testimonials-4",
@@ -122,7 +122,7 @@ const TestimonialsMgt = () => {
                   className="small_heading fontWeight500 mt-2 text-white"
                   style={{ maxWidth: "85%" }}
                 >
-                  Google Premier Partner | 18+ Years Experience | 5.0 Average Client Rating
+                  Google Premier Partner | Since 2005 | 5.0 Average Client Rating
                 </p>
                 <p className="mt-2 mt-lg-3 text-white" style={{ maxWidth: "85%" }}>
                   Read verified client testimonials and reviews for SIB Infotech. Rated 5.0 stars on

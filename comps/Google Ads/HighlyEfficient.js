@@ -15,7 +15,7 @@ const HighlyEfficient = () => {
         </h2>
 
           <p className="customText text-white mt-3">
-            Generic Google Ads campaigns waste money. Industry-specific strategies generate revenue. Over 18+ years, we have developed specialized playbooks for businesses across sectors, each with unique buyer journeys, keyword intents, and conversion bottlenecks.
+            Generic Google Ads campaigns waste money. Industry-specific strategies generate revenue. Since 2005, we have developed specialized playbooks for businesses across sectors, each with unique buyer journeys, keyword intents, and conversion bottlenecks.
 
           </p>
         </div>

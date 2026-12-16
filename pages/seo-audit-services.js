@@ -59,7 +59,7 @@ export default function SeoAuditServices() {
       <title>SEO Audit Services India | Free SEO Audit | SIB Infotech</title>
       <meta
         name="description"
-        content="Professional SEO audit services in India covering technical, on-page, off-page, competitor, and local SEO audits. Google Premier Partner with 18+ years of experience. Get your free SEO audit."
+        content="Professional SEO audit services in India since 2005, covering technical, on-page, off-page, competitor, and local SEO audits. Google Premier Partner. Get your free SEO audit."
       />
       <meta
         name="keywords"

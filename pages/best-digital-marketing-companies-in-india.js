@@ -60,7 +60,7 @@ export default function BestDigitalMarketingCompaniesInIndia() {
         name: "What is the best digital marketing company in India?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "The best digital marketing company depends on your specific goals, budget, and industry. SIB Infotech is recognized among the top digital marketing companies in India for businesses wanting end-to-end, ROI-driven SEO, PPC, social media, and web development with 18+ years of proven expertise.",
+          text: "The best digital marketing company depends on your specific goals, budget, and industry. SIB Infotech is recognized among the top digital marketing companies in India for businesses wanting end-to-end, ROI-driven SEO, PPC, social media, and web development from an agency operating since 2005.",
         },
       },
       {

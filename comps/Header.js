@@ -77,16 +77,16 @@ export default function Header() {
                       <li>
                         <div
                           className="menu_contact p-0 "
-                          href="tel:+91-9222260000"
+                          href="tel:+919222260000"
                         >
                           <i className="bi bi-telephone "></i>
 
                           <div className="menu_contact_inner">
                             <a
-                              href="tel:+91-9222260000"
+                              href="tel:+919222260000"
                               className="p-0 number_phone text_red"
                             >
-                              92222-60000
+                              +91 92222 60000
                             </a>
                             <a
                               href="mailto:contact@sibinfotech.com"
@@ -1083,7 +1083,7 @@ export default function Header() {
                 <li>
                   <a
                     target="_blank"
-                    href="https://www.facebook.com/sibinfotech/"
+                    href="https://www.facebook.com/sibinfotech"
                   >
                     <i className="fab fa-facebook-f"></i>
                   </a>
@@ -1096,7 +1096,7 @@ export default function Header() {
                 <li>
                   <a
                     target="_blank"
-                    href="https://www.linkedin.com/company/sib-infotech/"
+                    href="https://www.linkedin.com/company/sibinfotech/"
                   >
                     <i className="fab fa-linkedin-in"></i>
                   </a>

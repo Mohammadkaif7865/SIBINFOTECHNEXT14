@@ -71,7 +71,7 @@ const WhiteLabelSeoMgt = ({
       description: "Among the top 3% of Google Partners globally, giving your agency credibility beyond the white label arrangement.",
     },
     {
-      title: "20+ Years of SEO Experience",
+      title: "Since 2005",
       description: "Delivered SEO across every industry vertical and market, from local businesses to multinational enterprises.",
     },
     {
@@ -105,7 +105,7 @@ const WhiteLabelSeoMgt = ({
   const rightBoxContent = {
     heading: "White Label SEO Services for Agencies That Demand Results",
     description:
-      "SIB Infotech is a Google Premier Partner SEO agency with 18+ years of expertise and 850+ active clients. Our white label SEO program lets agencies and digital marketing consultants deliver enterprise-grade SEO under their own brand, without building an in-house team. NDA-protected. Fully managed. Transparent reporting.",
+      "SIB Infotech is a Google Premier Partner SEO agency operating since 2005 with 850+ active clients. Our white label SEO program lets agencies and digital marketing consultants deliver enterprise-grade SEO under their own brand, without building an in-house team. NDA-protected. Fully managed. Transparent reporting.",
   };
 
   const power_data = [
@@ -115,7 +115,7 @@ const WhiteLabelSeoMgt = ({
         "Earned through certified performance, verified ad spend management, and consistent client results — placing SIB Infotech in the top 3% of all Google Partners in India.",
     },
     {
-      title: "18+ Years of Search Engine Optimization Expertise",
+      title: "Since 2005",
       description:
         "From keyword-based optimization to AI Overviews and GEO in 2026 — SIB Infotech has adapted through every major Google algorithm update, for local businesses and multinationals alike.",
     },
@@ -211,7 +211,7 @@ const WhiteLabelSeoMgt = ({
                   </span>
                 </h1>
                 <p className="small_heading fontWeight500 mt-2 text-white" style={{ maxWidth: "85%" }}>
-                  Google Premier Partner | 18+ Years Experience | Trusted by 100+ Agencies
+                  Google Partner | Since 2005 | Trusted by 100+ agencies
                 </p>
                 <p className="mt-2 mt-lg-3 text-white" style={{ maxWidth: "85%" }}>
                   {heroIntro ||
@@ -290,7 +290,7 @@ const WhiteLabelSeoMgt = ({
                 </h3>
                 <ul className="list-unstyled">
                   <li className="mb-3">
-                    <strong>Google Premier Partner:</strong> Top 3% agency tier globally.
+                    <strong>Google Partner</strong>
                   </li>
                   <li className="mb-3">
                     <strong>NDA-Protected:</strong> Your client relationships stay yours.

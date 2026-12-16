@@ -252,8 +252,8 @@ export default function WebDevelopmentServices() {
             <Link href="/seo-company-mumbai">
               <span className="text_red">SEO marketing services</span>
             </Link>
-            . With its headquarters in Mumbai and branch offices in New Delhi
-            &amp; New York, our website development services agency with its
+            . With offices in Mumbai and New Delhi, our website development
+            services agency with its
             team of professional developers ensures to meet the expectations of
             clients with their white-collar skills. Our top web development
             services in Mumbai, India aim to meet all your digital requirements
@@ -287,7 +287,7 @@ export default function WebDevelopmentServices() {
               <p className="customText mt-3">
                 If you are confused about what your business website should look
                 like, no worries our web development company in Mumbai, India or
-                in New Delhi or New York expert web development consultants will
+                in New Delhi, our expert web development consultants will
                 help you solve all your queries. We offer our customers the
                 opportunity to consult our web development experts and they
                 ensure that the website meets the expectations of the clients.

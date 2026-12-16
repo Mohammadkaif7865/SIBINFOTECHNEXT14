@@ -59,7 +59,7 @@ const WooCommerceSeoMgt = () => {
         "Among the top 3% of Google Partners in India, with direct access to Google insights and beta features.",
     },
     {
-      title: "18+ Years of Expertise",
+      title: "Since 2005",
       description:
         "Proven performance across every major algorithm era, from Panda and Penguin through AI Overviews and generative search.",
     },
@@ -91,14 +91,14 @@ const WooCommerceSeoMgt = () => {
     subHeading: "WordPress-Native SEO That Drives Rankings and Revenue",
     cardTitle: "WooCommerce Flexibility, Expertly Managed",
     cardDescription:
-      "WooCommerce's flexibility creates plugin conflicts, crawl waste, and database bloat that generic agencies miss. SIB Infotech combines 18+ years of organic growth strategy with deep WordPress and WooCommerce technical knowledge.",
+      "WooCommerce's flexibility creates plugin conflicts, crawl waste, and database bloat that generic agencies miss. Since 2005, SIB Infotech has combined organic growth strategy with deep WordPress and WooCommerce technical knowledge.",
     buttonText: "Get Your Free WooCommerce SEO Audit",
   };
 
   const rightBoxContent = {
     heading: "The WooCommerce SEO Agency That Understands WordPress",
     description:
-      "WooCommerce is the world's most flexible ecommerce platform — but that flexibility creates real SEO complexity. Our WooCommerce SEO team combines WordPress-native technical expertise with 18+ years of organic growth strategy to help stores rank, convert, and grow.",
+      "WooCommerce is the world's most flexible ecommerce platform — but that flexibility creates real SEO complexity. Since 2005, our WooCommerce SEO team has combined WordPress-native technical expertise with organic growth strategy to help stores rank, convert, and grow.",
   };
 
   const power_data = [
@@ -118,7 +118,7 @@ const WooCommerceSeoMgt = () => {
         "Among the top 3% of Google Partners in India with direct access to Google insights, AI Overviews intelligence, and beta features.",
     },
     {
-      title: "18+ Years Across Every Algorithm Era",
+      title: "Since 2005",
       description:
         "From Panda and Penguin through Helpful Content and AI Overviews, our methodology has been battle-tested through every major update.",
     },
@@ -229,7 +229,7 @@ const WooCommerceSeoMgt = () => {
                   className="small_heading fontWeight500 mt-2 text-white"
                   style={{ maxWidth: "85%" }}
                 >
-                  Google Premier Partner | 18+ Years Experience | 850+ Active
+                  Google Premier Partner | Since 2005 | 850+ Active
                   Clients in 40+ Countries
                 </p>
                 <p className="mt-2 mt-lg-3 text-white" style={{ maxWidth: "85%" }}>
@@ -310,7 +310,7 @@ const WooCommerceSeoMgt = () => {
                 WooCommerce stores.
               </p>
               <p className="customText mt-3">
-                SIB Infotech has 18+ years of ecommerce SEO experience and deep
+                SIB Infotech has delivered ecommerce SEO since 2005 and has deep
                 expertise in WordPress and WooCommerce. Our WooCommerce SEO
                 service addresses every layer of the platform — from database
                 queries that slow crawl, to category page content strategy, to
@@ -336,7 +336,7 @@ const WooCommerceSeoMgt = () => {
                     in India.
                   </li>
                   <li className="mb-3">
-                    <strong>18+ Years Experience:</strong> Battle-tested
+                    <strong>Since 2005:</strong> Battle-tested
                     strategies across every algorithm era.
                   </li>
                 </ul>
@@ -451,10 +451,10 @@ const WooCommerceSeoMgt = () => {
                   WooCommerce Store for Free
                 </Link>
                 <Link
-                  href="tel:+912226057575"
+                  href="tel:+919222260000"
                   className="btnThemewhiteBorder"
                 >
-                  <i className="fa-solid fa-phone me-2"></i> +91 22 2605 7575
+                  <i className="fa-solid fa-phone me-2"></i> +91 92222 60000
                 </Link>
               </div>
               <p className="customText mt-4 mb-0">
@@ -498,7 +498,7 @@ const WooCommerceSeoMgt = () => {
           {
             title: "SEO Company in Mumbai",
             description:
-              "Our flagship SEO service. Google Premier Partner, 20+ years, ranking Mumbai businesses since 2005.",
+              "Our flagship SEO service. Google Premier Partner, helping Mumbai businesses rank since 2005.",
             href: "/seo-company-mumbai",
           },
           {

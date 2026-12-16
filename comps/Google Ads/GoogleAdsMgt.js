@@ -63,7 +63,7 @@ const GoogleAdsMgt = () => {
     },
     {
       title: "PROVEN EXPERTISED ",
-      description: "  16+ Years of PPC Experience", // Added to support expertise claim
+      description: "Since 2005", // Added to support expertise claim
     },
     {
       title: "Our Exprties with",
@@ -84,7 +84,7 @@ const GoogleAdsMgt = () => {
       description: "Focused on revenue and qualified leads, not vanity clicks",
     },
     {
-      title: " 18+ Years of Paid Media Expertise",
+      title: "Since 2005",
       description:
         "Battle-tested across hundreds of industries and ad spend levels",
     },
@@ -196,7 +196,7 @@ const GoogleAdsMgt = () => {
       <li class="customText">Ad creatives running without testing or improvements</li>
     </ul>`,
 
-      `With 20+ years of experience and millions in annual ad spend managed, SIB Infotech is recognized as a top-rated Google Ads management company. We create performance-driven Google Ads campaigns focused on increasing traffic, generating qualified leads, boosting sales, and maximizing ROI.`,
+      `Operating since 2005 with millions in annual ad spend managed, SIB Infotech is recognized as a top-rated Google Ads management company. We create performance-driven Google Ads campaigns focused on increasing traffic, generating qualified leads, boosting sales, and maximizing ROI.`,
     ],
     image1: {
       src: "/assets/images/instagram-ads-business-objective.svg",
@@ -208,7 +208,7 @@ const GoogleAdsMgt = () => {
     buttonText: "Let's Grow Your Business?",
     buttonLink: "/contact-us",
     phoneNumber: "+919222260000",
-    phoneDisplay: "+91 92222-60000",
+    phoneDisplay: "+91 92222 60000",
     phoneHelpText: "Need Help",
     callIcon: "/assets/images/icons/call-icon.svg",
   };
@@ -412,7 +412,7 @@ const GoogleAdsMgt = () => {
           bgBlack
           heading="Why Google Ads Works for "
           highlightedText=" Businesses in India"
-          description="As a Google Premier Partner, SIB Infotech works with businesses across industries to create and manage high-performing Google Ads campaigns. Backed by over 18 years of experience in paid advertising, our team has helped brands in e-commerce, real estate, healthcare, B2B, and more achieve their growth goals. Every client is assigned a dedicated Google Ads specialist who focuses on strategy, optimization, and performance, ensuring personalized support and consistent results."
+          description="As a Google Premier Partner, SIB Infotech works with businesses across industries to create and manage high-performing Google Ads campaigns. Backed by paid advertising experience since 2005, our team has helped brands in e-commerce, real estate, healthcare, B2B, and more achieve their growth goals. Every client is assigned a dedicated Google Ads specialist who focuses on strategy, optimization, and performance, ensuring personalized support and consistent results."
           // subDescription="That's the magic of Google Ads!. Whether it's Search, Display, Shopping, Video, or App ads, a well-optimized Google Ads campaign drives measurable business results."
           imageSrc="/assets/images/google-ads/google-ads.webp"
           imageAlt="Team Working"
@@ -470,7 +470,7 @@ const GoogleAdsMgt = () => {
           "Our Approach to Deliver A Successful Google Ads Management Service "
         }
         rightTitle={``}
-        rightDiscription={`Every successful Google Ads account follows a clear, repeatable process. SIB Infotech follows a structured 4-stage methodology refined over 18 years and 850+ clients, turning what most agencies treat as guesswork into a system built for predictable results.`}
+        rightDiscription={`Every successful Google Ads account follows a clear, repeatable process. SIB Infotech follows a structured 4-stage methodology refined since 2005 across 850+ clients, turning what most agencies treat as guesswork into a system built for predictable results.`}
         // tagline={'Seamless, Scalable, and Results-Driven'}
       />
       <TalkWithExpert
@@ -490,7 +490,7 @@ const GoogleAdsMgt = () => {
       <Cta2
         heading="Ready to Turn Google Ads from a Cost Into a Growth Engine? "
         subheading="Every day your campaigns run without proper optimization, you lose valuable ad spend and potential customers through irrelevant clicks, weak targeting, and poor bidding strategies.
-        As a Google Premier Partner with 20+ years of experience, SIB Infotech delivers data-driven Google Ads management service focused on leads, sales, and measurable ROI for businesses across 40+ countries. "
+        As a Google Premier Partner operating since 2005, SIB Infotech delivers data-driven Google Ads management service focused on leads, sales, and measurable ROI for businesses across 40+ countries. "
         tagline="Get a Google Ads Audit | Schedule a Strategy Call 
 "
         buttonText="Request a Free Consultation"

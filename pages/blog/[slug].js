@@ -484,7 +484,7 @@ function buildBlogPostingSchema({ post, title, description, author }) {
               ...(isAnujBajaj
                 ? {
                     url: "https://www.sibinfotech.com/anuj-bajaj",
-                    sameAs: ["https://in.linkedin.com/in/sibanujbajaj"],
+                    sameAs: ["https://www.linkedin.com/in/withanujbajaj/"],
                   }
                 : {}),
             }
@@ -797,7 +797,7 @@ function SingleBlog({ blog, blogs, blogSections, blogFaqs, author }) {
                             )}
                             {isAnujBajaj && (
                               <a
-                                href="https://in.linkedin.com/in/sibanujbajaj"
+                                href="https://www.linkedin.com/in/withanujbajaj/"
                                 className="authorLinkedIn"
                                 target="_blank"
                                 rel="noopener noreferrer"

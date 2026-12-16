@@ -20,7 +20,7 @@ const OurClients = ({ title }) => {
         </h4> */}
         <p className="text-center small_heading mt-4 ">
           Trusted by 1000+ Companies Worldwide <br />
-          20 Years of Excellence Driving Growth for them
+          Driving Growth Since 2005
         </p>
 
         <div className="mt-5">

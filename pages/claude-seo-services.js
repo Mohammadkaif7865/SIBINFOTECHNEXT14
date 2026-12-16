@@ -11,7 +11,7 @@ export default function ClaudeSeoService() {
 
       <meta
         name="description"
-        content="Create content that ranks on Google and gets cited in AI answers with Claude SEO services by SIB Infotech. 20+ years experience, 850+ clients. Book your free audit today."
+        content="Create content that ranks on Google and gets cited in AI answers with Claude SEO services by SIB Infotech since 2005. 850+ clients. Book your free audit today."
       />
 
       <meta
@@ -35,7 +35,7 @@ export default function ClaudeSeoService() {
 
       <meta
         property="og:description"
-        content="Create content that ranks on Google and gets cited in AI answers with Claude SEO services by SIB Infotech. 20+ years, 850+ clients. Free audit."
+        content="Create content that ranks on Google and gets cited in AI answers with Claude SEO services by SIB Infotech since 2005. 850+ clients. Free audit."
       />
 
       <meta
@@ -54,7 +54,7 @@ export default function ClaudeSeoService() {
       />
       <meta
         property="twitter:description"
-        content="Create content that ranks on Google and gets cited in AI answers with Claude SEO services. 20+ years, 850+ clients. Free audit."
+        content="Create content that ranks on Google and gets cited in AI answers with Claude SEO services since 2005. 850+ clients. Free audit."
       />
       <meta
         property="twitter:image"
@@ -254,8 +254,8 @@ export default function ClaudeSeoService() {
 
   const whyChooseSib = [
     {
-      title: "20+ Years of Real SEO Experience",
-      text: "                      SEO has changed dramatically over 20+ years. Algorithms have shifted, strategies have evolved and tools have transformed. SIB Infotech has been through every change and adapted every time. That experience is something no new agency can replicate overnight.",
+      title: "Since 2005",
+      text: "                      SEO has changed dramatically since 2005. Algorithms have shifted, strategies have evolved and tools have transformed. SIB Infotech has been through every change and adapted every time. That experience is something no new agency can replicate overnight.",
       icon: "fa-solid fa-medal",
     },
     {
@@ -479,8 +479,8 @@ export default function ClaudeSeoService() {
                 <p className="mt-3 text-white">
                   Struggling to create content that ranks on Google and gets
                   cited in AI search? SIB Infotech&apos;s Claude SEO services
-                  combine the intelligence of Claude AI with                   20+ years of real
-                  SEO expertise to deliver rankings that last, content that gets
+                  combine the intelligence of Claude AI with SEO expertise
+                  developed since 2005 to deliver rankings that last, content that gets
                   discovered and traffic that actually converts.
                 </p>
 
@@ -555,8 +555,8 @@ export default function ClaudeSeoService() {
 
               <p className="textGrey mb-2">
                 We combine the deep reasoning and long-form writing capabilities
-                  of Claude AI SEO optimization with 20+ years of real SEO
-                expertise. This means every strategy we build is backed by
+                of Claude AI SEO optimization with real SEO expertise developed
+                since 2005. This means every strategy we build is backed by
                 experience, every piece of content is optimized for search
                 intent and every result is something you can actually measure
                 and not just read in a report.
@@ -966,7 +966,7 @@ export default function ClaudeSeoService() {
               </p>
 
               <p className="title mb-3">
-                As a Google Premier Partner with 20+ years of SEO expertise and
+                As a Google Premier Partner with SEO expertise since 2005 and
                 a proven AI-powered approach, we know exactly what it takes to
                 build rankings that last and traffic that keeps growing.
               </p>

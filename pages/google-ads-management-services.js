@@ -33,7 +33,7 @@ export default function GoogleAdsManagementServices() {
     {
       id: "faq20",
       question: "What makes SIB Infotech different from other PPC agencies?",
-      answer: `<div className="accordion-body"><p>SIB Infotech focuses on measurable business outcomes rather than vanity metrics like clicks or impressions alone. As a Google Premier Partner, the company follows proven optimization strategies backed by 20+ years of industry experience. Clients receive transparent reporting, dedicated account management, regular campaign optimization, and data-driven performance tracking focused on lead quality and return on investment.</p></div>`,
+      answer: `<div className="accordion-body"><p>SIB Infotech focuses on measurable business outcomes rather than vanity metrics like clicks or impressions alone. As a Google Premier Partner, the company follows proven optimization strategies refined since 2005. Clients receive transparent reporting, dedicated account management, regular campaign optimization, and data-driven performance tracking focused on lead quality and return on investment.</p></div>`,
     },
     {
       id: "faq21",
@@ -121,7 +121,7 @@ export default function GoogleAdsManagementServices() {
       </title>
       <meta
         name="description"
-        content="Drive qualified leads and sales with expert Google Ads management in Mumbai from a Google Premier Partner. 20+ years experience, 850+ businesses."
+        content="Google Ads management from SIB Infotech in Mumbai, a Google Partner. Search, Performance Max, YouTube and remarketing for leads and sales."
       />
       <meta
         name="keywords"
@@ -139,7 +139,7 @@ export default function GoogleAdsManagementServices() {
       />
       <meta
         property="og:description"
-        content="Drive qualified leads and sales with expert Google Ads management in Mumbai from a Google Premier Partner. 20+ years, 850+ businesses, 4.8★ rating. Free audit."
+        content="Google Ads management from SIB Infotech in Mumbai, a Google Partner. Search, Performance Max, YouTube and remarketing for leads and sales."
       />
       <meta
         property="og:image"
@@ -157,7 +157,7 @@ export default function GoogleAdsManagementServices() {
       />
       <meta
         property="twitter:description"
-        content="Drive qualified leads and sales with expert Google Ads management in Mumbai from a Google Premier Partner. 20+ years, 850+ businesses, 4.8★ rating."
+        content="Google Ads management from SIB Infotech in Mumbai, a Google Partner. Search, Performance Max, YouTube and remarketing for leads and sales."
       />
       <meta
         property="twitter:image"

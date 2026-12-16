@@ -28,7 +28,7 @@ const about3Data = {
   buttonText: "Let's Grow Your Business?",
   buttonLink: "/contact",
   phoneNumber: "+919222260000",
-  phoneDisplay: "+91 92222-60000",
+  phoneDisplay: "+91 92222 60000",
   phoneHelpText: "Need Help",
   callIcon: "/assets/images/icons/call-icon.svg",
 };

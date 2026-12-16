@@ -63,7 +63,7 @@ const SeoBangaloreMgt = () => {
       description: "Ranked among the top 3% of Google Partners in India with direct access to beta features.",
     },
     {
-      title: "18+ Years of SEO Expertise",
+      title: "Since 2005",
       description: "Battle-tested through Panda, Penguin, Helpful Content, and AI Overview updates.",
     },
     {
@@ -107,7 +107,7 @@ const SeoBangaloreMgt = () => {
         "Earned through certified performance, verified ad spend management, and consistent client results — placing SIB Infotech in the top 3% of all Google Partners in India.",
     },
     {
-      title: "18+ Years of Search Engine Optimization Expertise",
+      title: "Since 2005",
       description:
         "From keyword-based optimization to AI Overviews and GEO in 2026 — SIB Infotech has adapted through every major Google algorithm update.",
     },
@@ -184,7 +184,7 @@ const SeoBangaloreMgt = () => {
     {
       id: "faq6",
       question: "What makes SIB Infotech different from other SEO agencies in Bangalore?",
-      answer: `<p>SIB Infotech is a Google Premier Partner with 18+ years of experience and a track record with enterprise clients including Airtel, Finolex, and Jindal Steel. We provide dedicated account management and report on actual business outcomes.</p>`,
+      answer: `<p>SIB Infotech is a Google Premier Partner operating since 2005 with a track record serving enterprise clients including Airtel, Finolex, and Jindal Steel. We provide dedicated account management and report on actual business outcomes.</p>`,
     },
   ];
 
@@ -201,10 +201,10 @@ const SeoBangaloreMgt = () => {
                   <span className="text_red fontWeight700">Bangalore</span> That Delivers Page-1 Rankings
                 </h1>
                 <p className="small_heading fontWeight500 mt-2 text-white" style={{ maxWidth: "85%" }}>
-                  Google Premier Partner | 18+ Years Experience | 850+ Active Clients in 40+ Countries
+                  Google Premier Partner | Since 2005 | 850+ Active Clients in 40+ Countries
                 </p>
                 <p className="mt-2 mt-lg-3 text-white" style={{ maxWidth: "85%" }}>
-                  SIB Infotech is a Google Premier Partner digital marketing agency with 18+ years of experience. We help Bangalore businesses achieve page-1 Google rankings, generate qualified leads, and grow revenue through data-driven SEO strategies tailored to the Bangalore market.
+                  SIB Infotech is a Google Premier Partner digital marketing agency operating since 2005. We help Bangalore businesses achieve page-1 Google rankings, generate qualified leads, and grow revenue through data-driven SEO strategies tailored to the Bangalore market.
                 </p>
                 <div className="mt-4">
                   <Link href="/contact-us" className="btnThemeRed me-3">
@@ -266,7 +266,7 @@ const SeoBangaloreMgt = () => {
                 <span className="text_red">Thriving Business Ecosystem</span>
               </h2>
               <p className="customText mt-3">
-                Bangalore is India's Silicon Valley and one of the most competitive digital markets in the country. For businesses here, ranking on Google's first page is not just an advantage: it is a necessity. SIB Infotech is a Google Premier Partner SEO company with 18+ years of experience helping businesses across industries grow their organic visibility, generate qualified leads, and build long-term digital authority.
+                Bangalore is India's Silicon Valley and one of the most competitive digital markets in the country. For businesses here, ranking on Google's first page is not just an advantage: it is a necessity. SIB Infotech is a Google Premier Partner SEO company helping businesses across industries grow their organic visibility, generate qualified leads, and build long-term digital authority since 2005.
               </p>
               <p className="customText mt-3">
                 With offices in Mumbai and Delhi and a client base spanning 40+ countries, SIB Infotech brings enterprise-grade SEO expertise to businesses of every size in Bangalore. Whether you are a startup in Bangalore's thriving IT and startup ecosystem or an established brand looking to dominate local search, our team delivers measurable, durable rankings.
@@ -282,7 +282,7 @@ const SeoBangaloreMgt = () => {
                     <strong>Google Premier Partner:</strong> Top 3% agency tier in India.
                   </li>
                   <li className="mb-3">
-                    <strong>18+ Years Experience:</strong> Battle-tested strategies.
+                    <strong>Since 2005:</strong> Battle-tested strategies.
                   </li>
                   <li className="mb-3">
                     <strong>Zero Lock-in Contracts:</strong> Flexible performance model.

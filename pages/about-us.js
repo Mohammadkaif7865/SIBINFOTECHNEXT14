@@ -8,7 +8,7 @@ import BreadcrumbSchema from "@/comps/BreadcrumbSchema";
 export default function AboutUs() {
   const metaTags = (
     <>
-      <title>About SIB Infotech | Top Digital Marketing Agency in India</title>
+      <title>About SIB Infotech | Digital Marketing Agency Since 2005</title>
       <meta
         name="description"
         content="Discover the journey and expertise of SIB Infotech. Learn how our team delivers innovative and exceptional digital marketing services to drive your success."
@@ -19,7 +19,7 @@ export default function AboutUs() {
       <meta property="og:url" content="https://www.sibinfotech.com/about-us" />
       <meta
         property="og:title"
-        content="About SIB Infotech | Top Digital Marketing Agency in India"
+        content="About SIB Infotech | Digital Marketing Agency Since 2005"
       />
       <meta
         property="og:description"
@@ -37,7 +37,7 @@ export default function AboutUs() {
       />
       <meta
         property="twitter:title"
-        content="About SIB Infotech | Top Digital Marketing Agency in India"
+        content="About SIB Infotech | Digital Marketing Agency Since 2005"
       />
       <meta
         property="twitter:description"
@@ -49,7 +49,7 @@ export default function AboutUs() {
       />
       <BreadcrumbSchema
           url="https://www.sibinfotech.com/about-us"
-          breadcrumbTitle="About SIB Infotech | Top Digital Marketing Agency in India "
+          breadcrumbTitle="About SIB Infotech | Digital Marketing Agency Since 2005"
           // PageRatingSchema
           // description
           // reviewCount

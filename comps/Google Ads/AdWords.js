@@ -6,7 +6,7 @@ import Image from "next/image";
 const AdWords = () => {
   const adListData = [
     "We manage Millions of Ads spent every year.",
-    "Ecommerce Ads Experts with over 16+ years experience as a leading eCommerce agency.",
+    "Ecommerce Ads Experts operating since 2005 as a leading eCommerce agency.",
     "Lead generation & branding campaigns Expertise",
     "Proven Formula",
     "ROI Driven",

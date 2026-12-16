@@ -47,8 +47,8 @@ export default function SchemaMarkupGenerator() {
   const [business, setBusiness] = useState({
     name: "SIB Infotech - Digital Marketing Agency",
     type: "ProfessionalService",
-    url: "https://www.sibinfotech.com",
-    telephone: "+91-9222260000",
+    url: "https://www.sibinfotech.com/",
+    telephone: "+91 92222 60000",
     streetAddress: "123 Business Park, Andheri East",
     addressLocality: "Mumbai",
     addressRegion: "MH",
@@ -74,7 +74,8 @@ export default function SchemaMarkupGenerator() {
     name: "SIB Infotech",
     url: "https://www.sibinfotech.com",
     logo: "https://www.sibinfotech.com/assets/images/logo.webp",
-    sameAs: "https://www.facebook.com/sibinfotech, https://twitter.com/sibinfotech",
+    sameAs:
+      "https://www.linkedin.com/company/sibinfotech/, https://www.facebook.com/sibinfotech, https://www.instagram.com/sibinfotech, https://www.youtube.com/user/sibinfotech, https://x.com/sibinfotech, https://clutch.co/profile/sib-infotech, https://www.google.com/maps?cid=10831579352190589026, https://www.google.com/maps?cid=9095562244807528693",
   });
 
   // Dynamic JSON-LD builder based on selected schema

@@ -58,7 +58,7 @@ export default function AppStoreOptimization() {
       <title>App Store Optimisation India | ASO Services | SIB Infotech</title>
       <meta
         name="description"
-        content="Boost your app downloads with expert ASO services in India. App Store and Google Play optimisation by SIB Infotech. 18+ years experience. Free ASO audit."
+        content="Boost your app downloads with expert ASO services in India. App Store and Google Play optimisation by SIB Infotech since 2005. Free ASO audit."
       />
       <meta
         name="keywords"
@@ -76,7 +76,7 @@ export default function AppStoreOptimization() {
       />
       <meta
         property="og:description"
-        content="Boost your app downloads with expert ASO services in India. App Store and Google Play optimisation by SIB Infotech. 18+ years experience. Free ASO audit."
+        content="Boost your app downloads with expert ASO services in India. App Store and Google Play optimisation by SIB Infotech since 2005. Free ASO audit."
       />
       <meta
         property="og:image"
@@ -94,7 +94,7 @@ export default function AppStoreOptimization() {
       />
       <meta
         property="twitter:description"
-        content="Boost your app downloads with expert ASO services in India. App Store and Google Play optimisation by SIB Infotech. 18+ years experience. Free ASO audit."
+        content="Boost your app downloads with expert ASO services in India. App Store and Google Play optimisation by SIB Infotech since 2005. Free ASO audit."
       />
       <meta
         property="twitter:image"

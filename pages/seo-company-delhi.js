@@ -59,7 +59,7 @@ export default function SeoCompanyDelhi() {
       <title>SEO Company in Delhi NCR | Google Partner | SIB Infotech</title>
       <meta
         name="description"
-        content="Leading SEO company in Delhi NCR with an office in Delhi. Google Premier Partner. 20+ years of experience. Transparent SEO for real business growth. Free audit."
+        content="SEO company in Delhi with an office at Tagore Garden, New Delhi. SEO, AEO and GEO since 2005. Google Partner. Get a free SEO audit."
       />
       <meta
         name="keywords"
@@ -78,7 +78,7 @@ export default function SeoCompanyDelhi() {
       />
       <meta
         property="og:description"
-        content="Leading SEO company in Delhi NCR with an office in Delhi. Google Premier Partner. 20+ years of experience. Transparent SEO for real business growth. Free audit."
+        content="Leading SEO company in Delhi NCR with an office in Delhi, operating since 2005. Google Premier Partner. Transparent SEO for real business growth. Free audit."
       />
       <meta
         property="og:image"
@@ -96,7 +96,7 @@ export default function SeoCompanyDelhi() {
       />
       <meta
         property="twitter:description"
-        content="Leading SEO company in Delhi NCR with an office in Delhi. Google Premier Partner. 20+ years of experience. Transparent SEO for real business growth. Free audit."
+        content="Leading SEO company in Delhi NCR with an office in Delhi, operating since 2005. Google Premier Partner. Transparent SEO for real business growth. Free audit."
       />
       <meta
         property="twitter:image"

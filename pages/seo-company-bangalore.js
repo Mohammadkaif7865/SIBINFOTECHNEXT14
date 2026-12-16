@@ -34,7 +34,7 @@ export default function SeoCompanyBangalore() {
     name: "SEO Services in Bangalore",
     url: "https://www.sibinfotech.com/seo-company-bangalore/",
     description:
-      "Comprehensive SEO services for Bangalore businesses including technical SEO, on-page optimisation, link building, local SEO, content marketing, and AI SEO. Google Premier Partner with 18+ years of proven results.",
+      "Comprehensive SEO services for Bangalore businesses since 2005, including technical SEO, on-page optimisation, link building, local SEO, content marketing, and AI SEO. Google Premier Partner.",
     serviceType: "Search Engine Optimisation",
     keywords:
       "SEO company in Bangalore, SEO agency Bangalore, local SEO Bangalore, technical SEO, link building India",
@@ -56,10 +56,10 @@ export default function SeoCompanyBangalore() {
 
   const metaTags = (
     <>
-      <title>SEO Company in Bangalore | 20+ Years | SIB Infotech</title>
+      <title>SEO Company in Bangalore Since 2005 | SIB Infotech</title>
       <meta
         name="description"
-        content="Top-rated SEO company in Bangalore. Google Premier Partner with 20+ years of experience. Data-driven SEO for page-1 rankings. Get your free SEO audit."
+        content="Top-rated SEO company in Bangalore since 2005. Google Premier Partner. Data-driven SEO for page-1 rankings. Get your free SEO audit."
       />
       <meta
         name="keywords"
@@ -74,11 +74,11 @@ export default function SeoCompanyBangalore() {
       />
       <meta
         property="og:title"
-        content="SEO Company in Bangalore | 20+ Years | SIB Infotech"
+        content="SEO Company in Bangalore Since 2005 | SIB Infotech"
       />
       <meta
         property="og:description"
-        content="Top-rated SEO company in Bangalore. Google Premier Partner with 20+ years of experience. Data-driven SEO for page-1 rankings. Get your free SEO audit."
+        content="Top-rated SEO company in Bangalore since 2005. Google Premier Partner. Data-driven SEO for page-1 rankings. Get your free SEO audit."
       />
       <meta
         property="og:image"
@@ -92,11 +92,11 @@ export default function SeoCompanyBangalore() {
       />
       <meta
         property="twitter:title"
-        content="SEO Company in Bangalore | 20+ Years | SIB Infotech"
+        content="SEO Company in Bangalore Since 2005 | SIB Infotech"
       />
       <meta
         property="twitter:description"
-        content="Top-rated SEO company in Bangalore. Google Premier Partner with 20+ years of experience. Data-driven SEO for page-1 rankings. Get your free SEO audit."
+        content="Top-rated SEO company in Bangalore since 2005. Google Premier Partner. Data-driven SEO for page-1 rankings. Get your free SEO audit."
       />
       <meta
         property="twitter:image"

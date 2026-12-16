@@ -222,7 +222,7 @@ export default function SearchAiOptimization() {
 
   const whyChooseSib = [
     {
-      title: "18+ Years of Real SEO Experience",
+      title: "Since 2005",
       text: "SEO has changed dramatically over the years. Algorithms have shifted, strategies have evolved and tools have transformed. SIB Infotech has been through every change and adapted every time. That experience is something no new agency can replicate overnight.",
       icon: "fa-solid fa-medal",
     },
@@ -594,7 +594,7 @@ export default function SearchAiOptimization() {
                 AI-powered search results, build authority that AI platforms
                 trust and create content strategies that work across Google AI
                 Overviews, ChatGPT, Gemini and Perplexity, backed by AI search
-                optimization expertise and 20+ years of real SEO experience.
+                optimization expertise and real SEO experience since 2005.
               </p>
 
               <p className="textGrey mb-4">
@@ -997,8 +997,8 @@ export default function SearchAiOptimization() {
 
               <p className="title mb-3">
                 SIB Infotech&apos;s search AI optimization services are built to
-                change that. As a Google Premier Partner with 20+ years of SEO
-                expertise and a proven AI-powered approach, we know exactly what
+                change that. As a Google Premier Partner with SEO experience since 2005
+                and a proven AI-powered approach, we know exactly what
                 it takes to get your business discovered, cited and ranked
                 across every major AI search platform.
               </p>

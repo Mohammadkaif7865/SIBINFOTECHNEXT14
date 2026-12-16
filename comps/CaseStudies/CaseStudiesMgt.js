@@ -67,14 +67,19 @@ const services = ["All Services", "SEO", "Google Ads"];
 
 const statsBar = [
   {
-    value: "21+",
-    label: "Years in Digital Marketing",
+    value: "Since 2005",
+    label: "",
     desc: "Helping businesses grow online since 2005",
   },
   {
-    value: "1400+",
-    label: "Clients Served",
+    value: "850+",
+    label: "Clients",
     desc: "Small and mid-sized businesses, brands and institutions.",
+  },
+  {
+    value: "1,500+",
+    label: "Projects",
+    desc: "",
   },
   {
     value: "40+",
@@ -671,7 +676,7 @@ const CaseStudiesMgt = () => {
               <a href={`mailto:${EMAIL}`} className="text-white">
                 {EMAIL}
               </a>{" "}
-              · Monday to Saturday, 9:00 am to 6:00 pm
+              · Monday to Saturday, 9:00 am to 7:00 pm. Sunday closed
             </p>
             <p className="title cs-cta-office">
               Offices in Mumbai (Malad West) and New Delhi (Tagore Garden)

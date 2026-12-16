@@ -86,10 +86,10 @@ const BookConsultation = () => {
               <a
                 className="text-center   w-100 d-block mt-4 text-black fontHeading fontWeight600 regular_heading"
                 target="_blank"
-                href="tel:+91-92222-60000"
+                href="tel:+919222260000"
               >
                 {" "}
-                +91-92222-60000
+                +91 92222 60000
               </a>
             </div>
           </div>

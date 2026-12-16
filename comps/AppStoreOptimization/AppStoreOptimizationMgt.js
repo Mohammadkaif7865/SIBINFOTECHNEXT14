@@ -58,7 +58,7 @@ const AppStoreOptimizationMgt = () => {
       description: "Ranked among the top 3% of Google Partners in India with direct access to beta features.",
     },
     {
-      title: "18+ Years of Digital Marketing Expertise",
+      title: "Since 2005",
       description: "Battle-tested through every algorithm change across search engines and app stores.",
     },
     {
@@ -102,7 +102,7 @@ const AppStoreOptimizationMgt = () => {
         "Our search algorithm expertise extends from Google to the app stores, which share fundamental principles of relevance and user satisfaction.",
     },
     {
-      title: "18+ Years of Search & App Store Expertise",
+      title: "Since 2005",
       description:
         "We have navigated every algorithm change across search and app stores, building methodologies that deliver durable, compounding results.",
     },
@@ -200,10 +200,10 @@ const AppStoreOptimizationMgt = () => {
                   <span className="text_red fontWeight700">Grow App Downloads</span>
                 </h1>
                 <p className="small_heading fontWeight500 mt-2 text-white" style={{ maxWidth: "85%" }}>
-                  Google Premier Partner | 18+ Years Experience | App Store & Google Play ASO
+                  Google Premier Partner | Since 2005 | App Store & Google Play ASO
                 </p>
                 <p className="mt-2 mt-lg-3 text-white" style={{ maxWidth: "85%" }}>
-                  SIB Infotech is a Google Premier Partner digital marketing agency with 18+ years of experience. Our App Store Optimisation (ASO) service helps mobile app businesses rank higher on the App Store and Google Play, attract more qualified downloads, and improve in-app engagement rates.
+                  SIB Infotech is a Google Premier Partner digital marketing agency operating since 2005. Our App Store Optimisation (ASO) service helps mobile app businesses rank higher on the App Store and Google Play, attract more qualified downloads, and improve in-app engagement rates.
                 </p>
                 <div className="mt-4">
                   <Link href="/contact-us" className="btnThemeRed me-3">
@@ -281,7 +281,7 @@ const AppStoreOptimizationMgt = () => {
                     <strong>Google Premier Partner:</strong> Search expertise that transfers to app stores.
                   </li>
                   <li className="mb-3">
-                    <strong>18+ Years Experience:</strong> Durable, proven methodologies.
+                    <strong>Since 2005:</strong> Durable, proven methodologies.
                   </li>
                   <li className="mb-3">
                     <strong>Dual-Store Coverage:</strong> App Store & Google Play optimisation.
@@ -577,7 +577,7 @@ const AppStoreOptimizationMgt = () => {
           {
             title: "SEO Company in Mumbai",
             description:
-              "Our flagship SEO service. Google Premier Partner, 20+ years, ranking Mumbai businesses since 2005.",
+              "Our flagship SEO service. Google Premier Partner, helping Mumbai businesses rank since 2005.",
             href: "/seo-company-mumbai",
           },
           {

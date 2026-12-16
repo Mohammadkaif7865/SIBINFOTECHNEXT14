@@ -481,7 +481,7 @@ export default function EcommerceSeoServices() {
                 strategy at SIB Infotech
               </h3>
               <p className="customText">
-                We have been helping e-Commerce websites for more than 15 years,
+                We have been helping e-Commerce websites since 2005
                 to grow with the help of SEO to reach the first page of Google
                 results. We embed proven techniques to yield results as per your
                 business needs.

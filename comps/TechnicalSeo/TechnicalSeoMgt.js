@@ -100,7 +100,7 @@ const TechnicalSeoMgt = () => {
         "Among the top 3% of Google Partners in India, with direct access to Google insights and beta features.",
     },
     {
-      title: "18+ Years of Expertise",
+      title: "Since 2005",
       description:
         "Proven performance across every major algorithm era, from Panda and Penguin through AI Overviews and generative search.",
     },
@@ -132,7 +132,7 @@ const TechnicalSeoMgt = () => {
     subHeading: "Technical SEO That Makes Every Other SEO Investment Work",
     cardTitle: "Fix the Foundation, Unlock the Rankings",
     cardDescription:
-      "Content and links only work if Google can efficiently crawl, render, and index your website. SIB Infotech combines 18+ years of organic growth strategy with a deep technical SEO toolkit to fix the infrastructure your rankings are built on.",
+      "Content and links only work if Google can efficiently crawl, render, and index your website. Since 2005, SIB Infotech has combined organic growth strategy with a deep technical SEO toolkit to fix the infrastructure your rankings are built on.",
     buttonText: "Get Your Free Technical SEO Audit",
   };
 
@@ -159,7 +159,7 @@ const TechnicalSeoMgt = () => {
         "Among the top 3% of Google Partners in India with direct access to Google insights, AI Overviews intelligence, and beta features.",
     },
     {
-      title: "18+ Years Across Every Algorithm Era",
+      title: "Since 2005",
       description:
         "From Panda and Penguin through Helpful Content and AI Overviews, our methodology has been battle-tested through every major update.",
     },
@@ -247,7 +247,7 @@ const TechnicalSeoMgt = () => {
                   className="small_heading fontWeight500 mt-2 text-white"
                   style={{ maxWidth: "85%" }}
                 >
-                  Google Premier Partner | 18+ Years Experience | 850+ Active
+                  Google Premier Partner | Since 2005 | 850+ Active
                   Clients in 40+ Countries
                 </p>
                 <p className="mt-2 mt-lg-3 text-white" style={{ maxWidth: "85%" }}>
@@ -500,10 +500,10 @@ const TechnicalSeoMgt = () => {
                   Technical SEO Audit
                 </Link>
                 <Link
-                  href="tel:+912226057575"
+                  href="tel:+919222260000"
                   className="btnThemewhiteBorder"
                 >
-                  <i className="fa-solid fa-phone me-2"></i> +91 22 2605 7575
+                  <i className="fa-solid fa-phone me-2"></i> +91 92222 60000
                 </Link>
               </div>
               <p className="customText mt-4 mb-0">

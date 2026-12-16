@@ -9,16 +9,20 @@ export default function Home() {
     "@type": "Organization",
     "@id": "https://www.sibinfotech.com/#organization",
     name: "SIB Infotech",
-    url: "https://www.sibinfotech.com",
+    url: "https://www.sibinfotech.com/",
     logo: "https://www.sibinfotech.com/_next/image?url=%2Fassets%2Fimages%2Flogo%20(1).webp&w=1920&q=100",
     description:
       "SIB Infotech is a leading digital marketing agency in Mumbai, India, offering ROI-driven SEO, PPC, Google Ads, Meta Ads, Social Media Marketing, and Website Design services. Google Premier Partner with 850+ clients across 40+ countries.",
     foundingDate: "2005",
-    numberOfEmployees: { "@type": "QuantitativeValue", value: 50 },
+    numberOfEmployees: {
+      "@type": "QuantitativeValue",
+      minValue: 10,
+      maxValue: 49,
+    },
     contactPoint: [
       {
         "@type": "ContactPoint",
-        telephone: "+91-92222-60000",
+        telephone: "+91 92222 60000",
         contactType: "sales",
         areaServed: ["IN"],
         availableLanguage: ["English", "Hindi"],
@@ -27,17 +31,21 @@ export default function Home() {
     email: "contact@sibinfotech.com",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "107, Orbit Premises, Mindspace Near Inorbit Mall, Malad West",
+      streetAddress: "107, Orbit Premises, Mindspace, Near Inorbit Mall, Malad West",
       addressLocality: "Mumbai",
       addressRegion: "Maharashtra",
       postalCode: "400064",
       addressCountry: "IN",
     },
     sameAs: [
+      "https://www.linkedin.com/company/sibinfotech/",
       "https://www.facebook.com/sibinfotech",
-      "https://www.linkedin.com/company/sibinfotech",
-      "https://www.instagram.com/sibinfotech/",
-      "https://twitter.com/sibinfotech",
+      "https://www.instagram.com/sibinfotech",
+      "https://www.youtube.com/user/sibinfotech",
+      "https://x.com/sibinfotech",
+      "https://clutch.co/profile/sib-infotech",
+      "https://www.google.com/maps?cid=10831579352190589026",
+      "https://www.google.com/maps?cid=9095562244807528693",
     ],
   };
 
@@ -47,11 +55,11 @@ export default function Home() {
     name: "SIB Infotech – Digital Marketing Agency in Mumbai",
     image: "https://www.sibinfotech.com/assets/og/sib-infotech.webp",
     url: "https://www.sibinfotech.com",
-    telephone: "+91-92222-60000",
+    telephone: "+91 92222 60000",
     priceRange: "$$",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "107, Orbit Premises, Mindspace Near Inorbit Mall, Malad West",
+      streetAddress: "107, Orbit Premises, Mindspace, Near Inorbit Mall, Malad West",
       addressLocality: "Mumbai",
       addressRegion: "Maharashtra",
       postalCode: "400064",
@@ -65,8 +73,8 @@ export default function Home() {
     openingHoursSpecification: {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      opens: "09:30",
-      closes: "18:30",
+      opens: "09:00",
+      closes: "19:00",
     },
     areaServed: [
       { "@type": "City", name: "Mumbai" },
@@ -89,11 +97,11 @@ export default function Home() {
   const metaTags = (
     <>
       <title>
-        Top Digital Marketing Agency in Mumbai | SIB Infotech
+        Digital Marketing Agency in Mumbai Since 2005 | SIB Infotech
       </title>
       <meta
         name="description"
-        content="SIB Infotech is a trusted digital marketing agency in Mumbai, India, offering ROI-driven SEO, PPC, Google Ads, Meta Ads, Social Media, and Web Design services. Google Premier Partner. 850+ clients across 40+ countries."
+        content="SIB Infotech is a digital marketing agency in Malad West, Mumbai, since 2005. SEO, AEO and GEO, Google Ads, Meta Ads and websites. Google Partner."
       />
       <meta
         name="keywords"
@@ -103,11 +111,11 @@ export default function Home() {
       <meta property="og:url" content="https://www.sibinfotech.com/" />
       <meta
         property="og:title"
-        content="Top Digital Marketing Agency in Mumbai | SIB Infotech"
+        content="Digital Marketing Agency in Mumbai Since 2005 | SIB Infotech"
       />
       <meta
         property="og:description"
-        content="SIB Infotech is a trusted digital marketing agency in Mumbai, India, offering ROI-driven SEO, PPC, Google Ads, Meta Ads, Social Media, and Web Design services. Google Premier Partner. 850+ clients."
+        content="SIB Infotech is a digital marketing agency in Malad West, Mumbai, since 2005. SEO, AEO and GEO, Google Ads, Meta Ads and websites. Google Partner."
       />
       <meta
         property="og:image"
@@ -118,11 +126,11 @@ export default function Home() {
       <meta property="twitter:url" content="https://www.sibinfotech.com/" />
       <meta
         property="twitter:title"
-        content="Top Digital Marketing Agency in Mumbai | SIB Infotech"
+        content="Digital Marketing Agency in Mumbai Since 2005 | SIB Infotech"
       />
       <meta
         property="twitter:description"
-        content="SIB Infotech is a trusted digital marketing agency in Mumbai, India, offering ROI-driven SEO, PPC, Google Ads, Meta Ads, Social Media, and Web Design services. Google Premier Partner."
+        content="SIB Infotech is a digital marketing agency in Malad West, Mumbai, since 2005. SEO, AEO and GEO, Google Ads, Meta Ads and websites. Google Partner."
       />
       <meta
         property="twitter:image"
@@ -131,12 +139,12 @@ export default function Home() {
       {/* item prompt */}
       <meta
         itemprop="name"
-        content="Top Digital Marketing Agency in Mumbai | SIB Infotech"
+        content="Digital Marketing Agency in Mumbai Since 2005 | SIB Infotech"
       />
 
       <meta
         itemprop="description"
-        content="SIB Infotech is a trusted digital marketing agency in Mumbai, India, offering ROI-driven SEO, PPC, Google Ads, Meta Ads, Social Media, and Web Design services. Google Premier Partner."
+        content="SIB Infotech is a digital marketing agency in Malad West, Mumbai, since 2005. SEO, AEO and GEO, Google Ads, Meta Ads and websites. Google Partner."
       />
 
       <meta itemprop="url" content="https://www.sibinfotech.com/" />

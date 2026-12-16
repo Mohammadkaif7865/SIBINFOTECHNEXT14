@@ -87,7 +87,7 @@ export default function PpcManagementServices() {
                   </p>
                   <Link
                     className="green-btn"
-                    href="tel:+91-9222260000"
+                    href="tel:+919222260000"
                     target="_blank"
                   >
                     CALL US NOW

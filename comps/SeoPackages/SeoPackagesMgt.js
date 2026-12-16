@@ -96,7 +96,7 @@ const SeoPackagesMgt = () => {
         "Access to exclusive Google insights, beta features, and direct support that generic providers do not have.",
     },
     {
-      title: "18+ Years of Algorithm Experience",
+      title: "Since 2005",
       description:
         "We have navigated every Google algorithm update. Our strategies are built for long-term durability, not short-term ranking tricks.",
     },
@@ -166,7 +166,7 @@ const SeoPackagesMgt = () => {
                   className="small_heading fontWeight500 mt-2 text-white"
                   style={{ maxWidth: "85%" }}
                 >
-                  Google Premier Partner | 18+ Years Experience | Transparent Monthly SEO Plans
+                  Google Premier Partner | Since 2005 | Transparent Monthly SEO Plans
                 </p>
                 <p className="mt-2 mt-lg-3 text-white" style={{ maxWidth: "85%" }}>
                   Transparent, results-focused SEO packages from India's most trusted Google Premier
@@ -244,7 +244,7 @@ const SeoPackagesMgt = () => {
                 expect.
               </p>
               <p className="customText mt-3">
-                We are a Google Premier Partner with 18+ years of SEO experience and 850+ active
+                We are a Google Premier Partner providing SEO services since 2005 with 850+ active
                 clients across 40+ countries. Our packages are not designed to win the cheapest quote:
                 they are designed to win you rankings, traffic, and leads.
               </p>
@@ -458,7 +458,7 @@ const SeoPackagesMgt = () => {
                 <span className="text_red">Affordable SEO Packages</span> in Mumbai
               </h2>
               <p className="customText mt-3">
-                SIB Infotech offers affordable SEO packages in Mumbai designed for businesses of all sizes. As a leading SEO agency based in Mumbai with 18+ years of experience, we understand the local market dynamics and create tailored SEO packages that deliver measurable results for Mumbai businesses.
+                SIB Infotech offers affordable SEO packages in Mumbai designed for businesses of all sizes. As a leading SEO agency based in Mumbai operating since 2005, we understand the local market dynamics and create tailored SEO packages that deliver measurable results for Mumbai businesses.
               </p>
               <p className="customText mt-3">
                 Whether you are a startup in Andheri, an e-commerce business in Bandra, or an enterprise in BKC, our SEO packages in Mumbai include everything you need to dominate local and national search results. From technical SEO audits and on-page optimization to content creation and link building, our transparent monthly plans give you full visibility into the work being done.
@@ -525,7 +525,7 @@ const SeoPackagesMgt = () => {
               <div className="mt-4">
                 <p className="mb-1">
                   <i className="fa-solid fa-square-check me-2 text_red"></i>
-                  Phone: +91 22 2605 7575
+                  Phone: +91 92222 60000
                 </p>
                 <p className="mb-1">
                   <i className="fa-solid fa-square-check me-2 text_red"></i>

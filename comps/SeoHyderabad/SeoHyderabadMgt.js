@@ -63,7 +63,7 @@ const SeoHyderabadMgt = () => {
       description: "Ranked among the top 3% of Google Partners in India with direct access to beta features.",
     },
     {
-      title: "18+ Years of SEO Expertise",
+      title: "Since 2005",
       description: "Battle-tested through Panda, Penguin, Helpful Content, and AI Overview updates.",
     },
     {
@@ -107,7 +107,7 @@ const SeoHyderabadMgt = () => {
         "Earned through certified performance, verified ad spend management, and consistent client results — placing SIB Infotech in the top 3% of all Google Partners in India.",
     },
     {
-      title: "18+ Years of Search Engine Optimization Expertise",
+      title: "Since 2005",
       description:
         "From keyword-based optimization to AI Overviews and GEO in 2026 — SIB Infotech has adapted through every major Google algorithm update.",
     },
@@ -184,7 +184,7 @@ const SeoHyderabadMgt = () => {
     {
       id: "faq-hyderabad-6",
       question: "What makes a good SEO agency in Hyderabad?",
-      answer: `<p>A strong SEO agency should demonstrate a proven track record with verifiable client results, transparent reporting practices, a comprehensive methodology covering technical, on-page, and off-page SEO, and the ability to adapt to Google's evolving algorithm. SIB Infotech checks all of these: 18+ years of experience, Google Premier Partner status, and measurable client outcomes.</p>`,
+      answer: `<p>A strong SEO agency should demonstrate a proven track record with verifiable client results, transparent reporting practices, a comprehensive methodology covering technical, on-page, and off-page SEO, and the ability to adapt to Google's evolving algorithm. SIB Infotech checks all of these: experience since 2005, Google Premier Partner status, and measurable client outcomes.</p>`,
     },
   ];
 
@@ -201,10 +201,10 @@ const SeoHyderabadMgt = () => {
                   <span className="text_red fontWeight700">Hyderabad</span> for Pharma, IT, and High-Growth Businesses
                 </h1>
                 <p className="small_heading fontWeight500 mt-2 text-white" style={{ maxWidth: "85%" }}>
-                  Google Premier Partner | 18+ Years Experience | Packages from Rs. 20,000/month
+                  Google Premier Partner | Since 2005 | Packages from Rs. 20,000/month
                 </p>
                 <p className="mt-2 mt-lg-3 text-white" style={{ maxWidth: "85%" }}>
-                  SIB Infotech is a Google Premier Partner digital marketing agency with 18+ years of experience. We help Hyderabad businesses achieve page-1 Google rankings, generate qualified leads, and grow revenue through data-driven SEO strategies tailored to the Hyderabad market.
+                  SIB Infotech is a Google Premier Partner digital marketing agency operating since 2005. We help Hyderabad businesses achieve page-1 Google rankings, generate qualified leads, and grow revenue through data-driven SEO strategies tailored to the Hyderabad market.
                 </p>
                 <div className="mt-4">
                   <Link href="/contact-us" className="btnThemeRed me-3">
@@ -266,7 +266,7 @@ const SeoHyderabadMgt = () => {
                 <span className="text_red">Pharma & IT Ecosystem</span>
               </h2>
               <p className="customText mt-3">
-                Hyderabad is one of India's most dynamic commercial centres, home to a thriving pharmaceutical industry, a world-class IT corridor, and a rapidly expanding consumer market. For businesses in Hyderabad competing online, the difference between page 1 and page 2 of Google is the difference between steady lead flow and digital invisibility. SIB Infotech is a Google Premier Partner SEO company with 18+ years of experience delivering measurable organic growth for businesses across industries.
+                Hyderabad is one of India's most dynamic commercial centres, home to a thriving pharmaceutical industry, a world-class IT corridor, and a rapidly expanding consumer market. For businesses in Hyderabad competing online, the difference between page 1 and page 2 of Google is the difference between steady lead flow and digital invisibility. SIB Infotech is a Google Premier Partner SEO company delivering measurable organic growth for businesses across industries since 2005.
               </p>
               <p className="customText mt-3">
                 With offices in Mumbai and Delhi and a client base spanning 40+ countries, SIB Infotech brings enterprise-grade SEO expertise to businesses of every size in Hyderabad. Whether you are a startup in Hyderabad's thriving pharmaceutical and IT ecosystem or an established brand looking to dominate local search, our team delivers measurable, durable rankings.
@@ -282,7 +282,7 @@ const SeoHyderabadMgt = () => {
                     <strong>Google Premier Partner:</strong> Top 3% agency tier in India.
                   </li>
                   <li className="mb-3">
-                    <strong>18+ Years Experience:</strong> Battle-tested strategies.
+                    <strong>Since 2005:</strong> Battle-tested strategies.
                   </li>
                   <li className="mb-3">
                     <strong>Pharma & IT Specialization:</strong> Compliance-aware SEO strategies.

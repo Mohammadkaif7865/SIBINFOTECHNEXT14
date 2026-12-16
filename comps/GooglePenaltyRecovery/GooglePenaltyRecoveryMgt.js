@@ -189,7 +189,7 @@ const GooglePenaltyRecoveryMgt = () => {
         "Among the top 3% of Google Partners in India, with direct access to Google insights and beta features.",
     },
     {
-      title: "18+ Years of Expertise",
+      title: "Since 2005",
       description:
         "Proven performance across every major algorithm era, from Panda and Penguin through AI Overviews and generative search.",
     },
@@ -221,14 +221,14 @@ const GooglePenaltyRecoveryMgt = () => {
     subHeading: "Precise Diagnosis. Methodical Recovery. Proven Track Record.",
     cardTitle: "Recover Rankings With a Documented Methodology",
     cardDescription:
-      "A Google penalty can drop your organic traffic by 50% to 100% overnight. Every day without a fix is revenue lost permanently. SIB Infotech has recovered rankings for businesses across India following both manual penalties and algorithmic updates — with a documented methodology and an 18-year track record.",
+      "A Google penalty can drop your organic traffic by 50% to 100% overnight. Every day without a fix is revenue lost permanently. SIB Infotech has recovered rankings for businesses across India following both manual penalties and algorithmic updates — with a documented methodology refined since 2005.",
     buttonText: "Get Your Free Penalty Diagnosis",
   };
 
   const rightBoxContent = {
     heading: "The Penalty Recovery Team That Diagnoses Before It Acts",
     description:
-      "Google penalty recovery requires careful diagnosis before any action. Different penalty types require different treatments. SIB Infotech has 18+ years of Google algorithm experience — we diagnose precisely before we act, and we have recovered rankings for businesses across India following both manual penalties and algorithmic updates.",
+      "Google penalty recovery requires careful diagnosis before any action. Different penalty types require different treatments. SIB Infotech has built Google algorithm experience since 2005 — we diagnose precisely before we act, and we have recovered rankings for businesses across India following both manual penalties and algorithmic updates.",
   };
 
   const power_data = [
@@ -248,7 +248,7 @@ const GooglePenaltyRecoveryMgt = () => {
         "Among the top 3% of Google Partners in India with direct access to Google insights, AI Overviews intelligence, and beta features.",
     },
     {
-      title: "18+ Years Across Every Algorithm Era",
+      title: "Since 2005",
       description:
         "From Panda and Penguin through Helpful Content and AI Overviews, our recovery methodology has been battle-tested through every major update.",
     },
@@ -337,7 +337,7 @@ const GooglePenaltyRecoveryMgt = () => {
                   className="small_heading fontWeight500 mt-2 text-white"
                   style={{ maxWidth: "85%" }}
                 >
-                  Google Premier Partner | 18+ Years Experience | 850+ Active
+                  Google Premier Partner | Since 2005 | 850+ Active
                   Clients in 40+ Countries
                 </p>
                 <p className="mt-2 mt-lg-3 text-white" style={{ maxWidth: "85%" }}>
@@ -346,7 +346,7 @@ const GooglePenaltyRecoveryMgt = () => {
                   permanently. SIB Infotech has recovered rankings for
                   businesses across India following both manual penalties and
                   algorithmic updates — with a documented methodology and an
-                  18-year track record.
+                  track record since 2005.
                 </p>
                 <p className="mt-2 mt-lg-3 text-white small fw-bold" style={{ maxWidth: "85%" }}>
                   <i className="fa-solid fa-circle-exclamation me-2"></i>
@@ -658,7 +658,7 @@ const GooglePenaltyRecoveryMgt = () => {
           </div>
 
           <p className="customText mt-4 text-center">
-            SIB Infotech has 18+ years of Google algorithm experience. We
+            SIB Infotech has built Google algorithm experience since 2005. We
             diagnose precisely before we act.
           </p>
         </div>
@@ -710,10 +710,10 @@ const GooglePenaltyRecoveryMgt = () => {
                   Penalty Diagnosis Now
                 </Link>
                 <Link
-                  href="tel:+912226057575"
+                  href="tel:+919222260000"
                   className="btnThemewhiteBorder"
                 >
-                  <i className="fa-solid fa-phone me-2"></i> +91 22 2605 7575
+                  <i className="fa-solid fa-phone me-2"></i> +91 92222 60000
                 </Link>
               </div>
               <p className="customText mt-4 mb-0">
@@ -757,7 +757,7 @@ const GooglePenaltyRecoveryMgt = () => {
           {
             title: "SEO Company in Mumbai",
             description:
-              "Our flagship SEO service. Google Premier Partner, 20+ years, ranking Mumbai businesses since 2005.",
+              "Our flagship SEO service. Google Premier Partner, helping Mumbai businesses rank since 2005.",
             href: "/seo-company-mumbai",
           },
           {

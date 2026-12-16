@@ -11,7 +11,7 @@ export default function AiSeoServices() {
 
       <meta
         name="description"
-        content="Grow your organic traffic with expert AI SEO services by SIB Infotech. AI-powered strategy, content optimization and real rankings across Google and AI search. 20+ years, 850+ clients, Google Premier Partner."
+        content="Grow your organic traffic with expert AI SEO services by SIB Infotech since 2005. AI-powered strategy, content optimization and real rankings across Google and AI search. 850+ clients, Google Premier Partner."
       />
 
       <meta
@@ -35,7 +35,7 @@ export default function AiSeoServices() {
 
       <meta
         property="og:description"
-        content="Grow your organic traffic with expert AI SEO services by SIB Infotech. AI-powered strategy, content optimization and real rankings. 20+ years, 850+ clients."
+        content="Grow your organic traffic with expert AI SEO services by SIB Infotech since 2005. AI-powered strategy, content optimization and real rankings. 850+ clients."
       />
 
       <meta
@@ -54,7 +54,7 @@ export default function AiSeoServices() {
       />
       <meta
         property="twitter:description"
-        content="Grow your organic traffic with expert AI SEO services. AI-powered strategy, content optimization and real rankings. 20+ years, 850+ clients."
+        content="Grow your organic traffic with expert AI SEO services since 2005. AI-powered strategy, content optimization and real rankings. 850+ clients."
       />
       <meta
         property="twitter:image"
@@ -418,8 +418,8 @@ export default function AiSeoServices() {
 
   const whyChooseSib = [
     {
-      title: "20+ Years of Real SEO Experience",
-      text: "                      SEO has changed dramatically over 20+ years. Algorithms have shifted, strategies have evolved and tools have transformed. SIB Infotech has been through every change and adapted every time. That experience is something no new agency can replicate overnight.",
+      title: "Since 2005",
+      text: "                      SEO has changed dramatically since 2005. Algorithms have shifted, strategies have evolved and tools have transformed. SIB Infotech has been through every change and adapted every time. That experience is something no new agency can replicate overnight.",
       icon: "fa-solid fa-medal",
     },
     {
@@ -594,8 +594,8 @@ export default function AiSeoServices() {
 
               <p className="textGrey mb-3">
                 At SIB Infotech, our AI SEO services are built for this new
-                reality. As a trusted SEO AI Agency with 20+ years of hands-on
-                SEO experience and Google Premier Partner status, we help
+                reality. As a trusted SEO AI Agency with hands-on SEO experience since 2005
+                and Google Premier Partner status, we help
                 businesses rank higher on Google, get discovered in AI-generated
                 answers and build the kind of organic presence that grows
                 consistently month after month.
@@ -1046,7 +1046,7 @@ export default function AiSeoServices() {
 
               <p className="title mb-3">
                 SIB Infotech&apos;s AI SEO services are built to change that. As
-                a Google Premier Partner with 20+ years of SEO expertise and a
+                a Google Premier Partner with SEO expertise since 2005 and a
                 proven AI-powered approach, we know exactly what it takes to get
                 your business ranking on Google and cited across every major AI
                 search platform.
