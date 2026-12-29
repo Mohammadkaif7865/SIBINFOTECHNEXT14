@@ -31,7 +31,7 @@ import { MdTrendingUp, MdOutlineTimeline } from "react-icons/md";
 export default function AnujBajajPage() {
   const metaTags = (
     <>
-      <title>Anuj Bajaj – Leading SIB Infotech with the Mindset of a Captain | SIB Infotech</title>
+      <title>Anuj Bajaj – Founder &amp; MD of SIB Infotech</title>
       <meta
         name="description"
         content="Discover how Anuj Bajaj leads SIB Infotech with the discipline, strategic patience, and people-first mindset of a cricket captain. Built on consistency, transparency, and trust."

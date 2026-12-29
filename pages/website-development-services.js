@@ -116,7 +116,7 @@ export default function WebDevelopmentServices() {
   const metaTags = (
     <>
       <title>
-        Top Web Development Company in Mumbai | Website Development Services India | SIB Infotech
+        Website Development Company in Mumbai | SIB Infotech
       </title>
       <meta
         name="description"

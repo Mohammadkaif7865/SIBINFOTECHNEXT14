@@ -202,6 +202,8 @@ const HomePage = () => {
     image2: {
       src: "/assets/images/about-3-2.webp",
     },
+    image1Alt: "SIB Infotech office and workspace environment",
+    image2Alt: "SIB Infotech team collaborating in a professional work environment",
     buttonText: "Let's Grow Your Business?",
     buttonLink: "/contact",
     phoneNumber: "+919222260000",

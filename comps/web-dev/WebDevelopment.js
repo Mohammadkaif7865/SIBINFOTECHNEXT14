@@ -31,6 +31,8 @@ const WebDevelopment = () => {
     image2: {
       src: "/assets/images/web-dev/web-dev-about.webp",
     },
+    image1Alt: "Web developer writing and editing website code on a computer screen",
+    image2Alt: "HTML and CSS web development technologies displayed on a digital screen",
     buttonText: "Let's Grow Your Business?",
     buttonLink: "/contact",
     phoneNumber: "+919222260000",
