@@ -1,4 +1,11 @@
 @media (max-width: 768px) {
+  .contactLocationBox iframe {
+    display: block;
+    width: 100% !important;
+    min-width: 100% !important;
+    max-width: 100% !important;
+  }
+
   .itemReviews {
     width: 30%;
   }
@@ -368,6 +375,14 @@
   #contact_form_section .contact_form_box {
     width: 100%;
     padding: 20px 0;
+  }
+  .contactPage .contact-form {
+    padding: 18px;
+    border-radius: 12px;
+  }
+  .contact-form .form-group > .row.align-items-center {
+    --bs-gutter-x: 0.5rem;
+    padding: 8px 4px;
   }
   .mapRight {
     width: 100%;

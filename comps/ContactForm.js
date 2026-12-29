@@ -298,7 +298,7 @@ export default function ContactForm() {
                   <div className="contactItem">
                     <div className="row align-items-start g-3">
                       <div className="col-auto">
-                        <div className="contactItemIcon secondaryIcon">
+                        <div className="contactItemIcon primaryIcon">
                           <i className="fa fa-envelope"></i>
                         </div>
                       </div>
@@ -317,7 +317,7 @@ export default function ContactForm() {
                   <div className="contactItem">
                     <div className="row align-items-start g-3">
                       <div className="col-auto">
-                        <div className="contactItemIcon secondaryIcon">
+                        <div className="contactItemIcon primaryIcon">
                           <i className="fa fa-envelope text_primary"></i>
                         </div>
                       </div>
@@ -365,7 +365,7 @@ export default function ContactForm() {
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3768.411526446748!2d72.83122837433645!3d19.17721994878878!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7ce92f56b4ccd%3A0x965180085bc69862!2sSIB%20Infotech!5e0!3m2!1sen!2sin!4v1701172662132!5m2!1sen!2sin"
                 width="100%"
                 height="300"
-                style={{ border: "0" }}
+                style={{ border: "0", width: "100%", display: "block" }}
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
@@ -394,7 +394,7 @@ export default function ContactForm() {
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.990420950181!2d77.07941511455955!3d28.630049190945325!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d05e1990aeceb%3A0x7e39edabda3510f5!2sSIB%20Infotech!5e0!3m2!1sen!2sin!4v1678532823519!5m2!1sen!2sin"
                 width="100%"
                 height="300"
-                style={{ border: "0" }}
+                style={{ border: "0", width: "100%", display: "block" }}
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

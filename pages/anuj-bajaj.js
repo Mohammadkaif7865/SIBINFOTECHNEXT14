@@ -317,14 +317,6 @@ export default function AnujBajajPage() {
                   The Quiet Before the Captain Sets the Field
                 </h3>
                 <p className="customText mb-3">
-                  Anuj Bajaj is the Co-founder of SIB Infotech, a digital
-                  marketing agency he co-founded in Mumbai in 2005. He leads
-                  strategy for SEO, AEO, GEO and Google Ads for clients in
-                  India, the US and the UK, and oversees SIB&apos;s white label
-                  work for overseas agencies. He writes on AI search and paid
-                  ads on the SIB blog.
-                </p>
-                <p className="customText mb-3">
                   There is a particular kind of quiet that settles over a cricket ground just before a captain sets his field. The crowd doesn&apos;t always notice it, but the players do. It&apos;s the pause where a hundred small decisions — who bowls the next over, where the fielders stand, how much risk the situation allows — get made in the space of a few seconds, based on years of watching the game closely enough to know what it&apos;s actually telling you.
                 </p>
                 <p className="customText mb-3">
@@ -639,17 +631,31 @@ export default function AnujBajajPage() {
             </p>
           </div>
 
-          <div className="row g-4">
-            {leadershipPillars.map((pillar, i) => (
-              <div className="col-md-6 col-lg-4 col-xl-2-4" key={i} style={{ minWidth: "20%" }}>
+          <div className="row g-4 mb-4">
+            {leadershipPillars.slice(0, 2).map((pillar, i) => (
+              <div className="col-md-6 col-lg-6" key={i}>
                 <div className="pillar_card p-4 bg-white rounded-4 shadow-sm border h-100 text-center position-relative overflow-hidden">
                   <span className="pillar_watermark">{pillar.num}</span>
-                  <div className="pillar_icon_box mx-auto mb-3 bg-light rounded-circle d-flex align-items-center justify-content-center" style={{ width: 60, height: 60, fontSize: 24 }}>
+                  <div className="pillar_icon_box mx-auto mb-3 bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style={{ width: 60, height: 60, fontSize: 24 }}>
                     {pillar.icon}
                   </div>
-                  <h4 className="h5 fontWeight700 text-dark mb-1">{pillar.title}</h4>
-                  <p className="text_red small fw-semibold mb-3">{pillar.subtitle}</p>
-                  <p className="text-muted small mb-0">{pillar.desc}</p>
+                  <h4 className="small_heading fontWeight700 text-dark mb-1">{pillar.title}</h4>
+                  <p className="mb-0">{pillar.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="row g-4">
+            {leadershipPillars.slice(2).map((pillar, i) => (
+              <div className="col-md-6 col-lg-4" key={i + 2}>
+                <div className="pillar_card p-4 bg-white rounded-4 shadow-sm border h-100 text-center position-relative overflow-hidden">
+                  <span className="pillar_watermark">{pillar.num}</span>
+                  <div className="pillar_icon_box mx-auto mb-3 bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style={{ width: 60, height: 60, fontSize: 24 }}>
+                    {pillar.icon}
+                  </div>
+                  <h4 className="small_heading fontWeight700 text-dark mb-1">{pillar.title}</h4>
+                  <p className="mb-0">{pillar.desc}</p>
                 </div>
               </div>
             ))}
