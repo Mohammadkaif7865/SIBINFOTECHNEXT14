@@ -59,7 +59,7 @@ const SeoAuditServicesMgt = () => {
         "Among the top 3% of Google Partners in India, with direct access to Google insights and beta features.",
     },
     {
-      title: "18+ Years of Expertise",
+      title: "Since 2005",
       description:
         "Proven performance across every major algorithm era, from Panda and Penguin through AI Overviews and generative search.",
     },
@@ -91,14 +91,14 @@ const SeoAuditServicesMgt = () => {
     subHeading: "An SEO Audit That Becomes Your Growth Roadmap",
     cardTitle: "Know Exactly What to Fix First",
     cardDescription:
-      "SIB Infotech combines 18+ years of organic growth strategy with a full technical, on-page, and off-page audit toolkit to show you precisely what is holding your rankings back — and what to fix first.",
+      "Since 2005, SIB Infotech has combined organic growth strategy with a full technical, on-page, and off-page audit toolkit to show you precisely what is holding your rankings back — and what to fix first.",
     buttonText: "Get Your Free SEO Audit",
   };
 
   const rightBoxContent = {
     heading: "The SEO Audit Agency That Finds What Others Miss",
     description:
-      "Most SEO audits list problems. Ours prioritise them by business impact, benchmark you against competitors, and hand your team a step-by-step roadmap. Our auditors combine crawler-based analysis, Google Search Console data, and 18+ years of Google algorithm experience.",
+      "Most SEO audits list problems. Ours prioritise them by business impact, benchmark you against competitors, and hand your team a step-by-step roadmap. Our auditors combine crawler-based analysis, Google Search Console data, and Google algorithm experience built since 2005.",
   };
 
   const power_data = [
@@ -118,7 +118,7 @@ const SeoAuditServicesMgt = () => {
         "Among the top 3% of Google Partners in India with direct access to Google insights, AI Overviews intelligence, and beta features.",
     },
     {
-      title: "18+ Years Across Every Algorithm Era",
+      title: "Since 2005",
       description:
         "From Panda and Penguin through Helpful Content and AI Overviews, our audit methodology has been battle-tested through every major update.",
     },
@@ -202,7 +202,7 @@ const SeoAuditServicesMgt = () => {
                   className="small_heading fontWeight500 mt-2 text-white"
                   style={{ maxWidth: "85%" }}
                 >
-                  Google Premier Partner | 18+ Years Experience | 850+ Active
+                  Google Premier Partner | Since 2005 | 850+ Active
                   Clients in 40+ Countries
                 </p>
                 <p className="mt-2 mt-lg-3 text-white" style={{ maxWidth: "85%" }}>
@@ -389,10 +389,10 @@ const SeoAuditServicesMgt = () => {
                   SEO Audit
                 </Link>
                 <Link
-                  href="tel:+912226057575"
+                  href="tel:+919222260000"
                   className="btnThemewhiteBorder"
                 >
-                  <i className="fa-solid fa-phone me-2"></i> +91 22 2605 7575
+                  <i className="fa-solid fa-phone me-2"></i> +91 92222 60000
                 </Link>
               </div>
               <p className="customText mt-4 mb-0">

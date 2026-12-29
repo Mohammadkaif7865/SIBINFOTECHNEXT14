@@ -35,8 +35,8 @@ const WhyNeed = () => {
               </p>
               <p className="customText">
                 SIB Infotech is a Google Premier Partner and trusted Facebook
-                ads management company in Mumbai with 20+ years of digital
-                marketing experience. We have helped businesses like Archer
+                ads management company in Mumbai with digital marketing
+                experience since 2005. We have helped businesses like Archer
                 Chess Academy achieve a 355% increase in qualified leads and a
                 47% reduction in ad costs — proving that the right strategy
                 delivers real, measurable results.

@@ -38,7 +38,7 @@ class MyDocument extends Document {
       description:
         "SIB Infotech is a Google Premier Partner digital marketing agency offering SEO, PPC, Google Ads, social media marketing, web design, and web development services in Mumbai, India since 2005.",
       foundingDate: "2005",
-      telephone: "+91-92222-60000",
+      telephone: "+91 92222 60000",
       email: "contact@sibinfotech.com",
       serviceType:
         "Search Engine Optimization (SEO), Digital Marketing, Google Ads & PPC Management, Web Design & Development, Content Marketing, Local SEO, Social Media Marketing",
@@ -51,17 +51,31 @@ class MyDocument extends Document {
         { "@type": "Country", name: "UAE" },
       ],
       sameAs: [
-        "https://x.com/sibinfotech/",
-        "https://www.facebook.com/sibinfotech/",
+        "https://www.linkedin.com/company/sibinfotech/",
+        "https://www.facebook.com/sibinfotech",
+        "https://www.instagram.com/sibinfotech",
         "https://www.youtube.com/user/sibinfotech",
-        "https://linkedin.com/company/sibinfotech",
-        "https://www.instagram.com/sibinfotech/",
-        "https://www.pinterest.com/sibinfotech/",
+        "https://x.com/sibinfotech",
+        "https://clutch.co/profile/sib-infotech",
+        "https://www.google.com/maps?cid=10831579352190589026",
+        "https://www.google.com/maps?cid=9095562244807528693",
+      ],
+      founder: [
+        {
+          "@type": "Person",
+          name: "Anuj Bajaj",
+          sameAs: ["https://www.linkedin.com/in/withanujbajaj/"],
+        },
+        {
+          "@type": "Person",
+          name: "Radheyshyam Bajaj",
+          sameAs: ["https://www.linkedin.com/in/bajajradhey/"],
+        },
       ],
       address: {
         "@type": "PostalAddress",
         streetAddress:
-          "107, Orbit Premises, Mindspace Near Inorbit Mall, Malad West",
+          "107, Orbit Premises, Mindspace, Near Inorbit Mall, Malad West",
         addressLocality: "Mumbai",
         addressRegion: "Maharashtra",
         postalCode: "400064",
@@ -69,7 +83,7 @@ class MyDocument extends Document {
       },
       contactPoint: {
         "@type": "ContactPoint",
-        telephone: "+91-92222-60000",
+        telephone: "+91 92222 60000",
         contactType: "Customer Service",
         availableLanguage: ["English", "Hindi"],
       },
@@ -83,24 +97,26 @@ class MyDocument extends Document {
       url: "https://www.sibinfotech.com/",
       image: "https://www.sibinfotech.com/assets/og/sib-infotech.webp",
       logo: "https://www.sibinfotech.com/assets/images/logo.webp",
-      telephone: "+91-92222-60000",
+      telephone: "+91 92222 60000",
       email: "contact@sibinfotech.com",
       description:
         "SIB Infotech is a Google Premier Partner and leading digital marketing agency in Mumbai offering SEO, PPC, web design, and development services since 2005.",
       foundingDate: "2005",
-      priceRange: "Call +91-92222-60000 | contact@sibinfotech.com",
+      priceRange: "Call +91 92222 60000 | contact@sibinfotech.com",
       sameAs: [
-        "https://x.com/sibinfotech",
-        "https://www.linkedin.com/company/sib-infotech",
+        "https://www.linkedin.com/company/sibinfotech/",
         "https://www.facebook.com/sibinfotech",
-        "https://www.youtube.com/user/sibinfotech",
         "https://www.instagram.com/sibinfotech",
-        "https://www.pinterest.com/sibinfotech",
+        "https://www.youtube.com/user/sibinfotech",
+        "https://x.com/sibinfotech",
+        "https://clutch.co/profile/sib-infotech",
+        "https://www.google.com/maps?cid=10831579352190589026",
+        "https://www.google.com/maps?cid=9095562244807528693",
       ],
       address: {
         "@type": "PostalAddress",
         streetAddress:
-          "107, Orbit Premises, Mindspace Near Inorbit Mall, Malad West, Mumbai, Maharashtra 400064",
+          "107, Orbit Premises, Mindspace, Near Inorbit Mall, Malad West, Mumbai, Maharashtra 400064",
         addressLocality: "Malad (West), Mumbai",
         addressRegion: "Maharashtra",
         addressCountry: "IN",
@@ -128,7 +144,7 @@ class MyDocument extends Document {
       ],
       contactPoint: {
         "@type": "ContactPoint",
-        telephone: "+91 92222-60000",
+        telephone: "+91 92222 60000",
         contactType: "Customer Support",
         availableLanguage: ["English", "Hindi"],
       },

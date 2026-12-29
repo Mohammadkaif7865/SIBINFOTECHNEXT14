@@ -25,7 +25,7 @@ const Layout = ({ children }) => {
         <Footer />
       </div>
       <div className="bottom-bar1 d-lg-none">
-        <a target="_blank" href="tel:+91-92222-60000">
+        <a target="_blank" href="tel:+919222260000">
           <i className="fa-solid fa-phone"></i>
         </a>
         <a target="_blank" href="mailto:contact@sibinfotech.com">

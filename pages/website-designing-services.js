@@ -8,7 +8,7 @@ import "slick-carousel/slick/slick.css";
 export default function WebsiteDesigningServices() {
   const metaTags = (
     <>
-      <title>Website Designing Company in Mumbai | Web Design Services India | SIB Infotech</title>
+      <title>Website Design Services in Mumbai | Web Design Company</title>
       <meta
         name="description"
         content="SIB Infotech is a leading web design agency in Mumbai. Get responsive, SEO-friendly, and high-converting websites. Affordable packages – contact us now!"

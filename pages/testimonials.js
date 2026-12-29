@@ -28,7 +28,7 @@ export default function Testimonials() {
     name: "Client Testimonials & Reviews | SIB Infotech",
     url: "https://www.sibinfotech.com/testimonials",
     description:
-      "Read verified client testimonials and reviews for SIB Infotech. Rated 5.0 stars on Google, Clutch, TrustPilot and GoodFirms for SEO, digital marketing and web development services.",
+      "Read client reviews of SIB Infotech's SEO, Google Ads and website work, with links to Google, Clutch and Trustpilot.",
     publisher: {
       "@id": "https://www.sibinfotech.com/#organization",
     },
@@ -39,7 +39,7 @@ export default function Testimonials() {
       <title>Client Testimonials & Reviews | SIB Infotech</title>
       <meta
         name="description"
-        content="Read verified client testimonials and reviews for SIB Infotech. Rated 5.0 stars on Google, Clutch, TrustPilot and GoodFirms for SEO, digital marketing and web development."
+        content="Read client reviews of SIB Infotech's SEO, Google Ads and website work, with links to Google, Clutch and Trustpilot."
       />
       <meta
         name="keywords"
@@ -54,7 +54,7 @@ export default function Testimonials() {
       />
       <meta
         property="og:description"
-        content="Read verified client testimonials and reviews for SIB Infotech. Rated 5.0 stars on Google, Clutch, TrustPilot and GoodFirms for SEO, digital marketing and web development."
+        content="Read client reviews of SIB Infotech's SEO, Google Ads and website work, with links to Google, Clutch and Trustpilot."
       />
       <meta
         property="og:image"
@@ -69,7 +69,7 @@ export default function Testimonials() {
       />
       <meta
         property="twitter:description"
-        content="Read verified client testimonials and reviews for SIB Infotech. Rated 5.0 stars on Google, Clutch, TrustPilot and GoodFirms for SEO, digital marketing and web development."
+        content="Read client reviews of SIB Infotech's SEO, Google Ads and website work, with links to Google, Clutch and Trustpilot."
       />
       <meta
         property="twitter:image"

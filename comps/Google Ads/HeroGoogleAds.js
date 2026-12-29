@@ -18,8 +18,7 @@ const HeroGoogleAds = () => {
                   </span>
                 </h1>
                 <p className="small_heading fontWeight600 mt-lg-2 mt-2 text-white ">
-                  Google Premier Partner Agency Trusted by 850+ Brands in 40+
-                  Countries
+                  Google Partner trusted by 850+ clients in 40+ countries
                 </p>{" "}
                 <p className="text-white mt-2 title">
                   Based in Mumbai, SIB Infotech offers Google Ads campaign

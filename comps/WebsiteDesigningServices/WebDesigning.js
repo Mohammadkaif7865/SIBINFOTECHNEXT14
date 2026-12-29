@@ -33,10 +33,12 @@ const WebDesigning = () => {
     image2: {
       src: "/assets/images/web-desinging1.webp",
     },
+    image1Alt: "Website designers collaborating on website UI and UX design using wireframes and desktop screens",
+    image2Alt: "Creative website design layout with business professionals collaborating on a web design project",
     buttonText: "Let's Grow Your Business?",
     buttonLink: "/contact",
     phoneNumber: "+919222260000",
-    phoneDisplay: "+91 92222-60000",
+    phoneDisplay: "+91 92222 60000",
     phoneHelpText: "Need Help",
     callIcon: "/assets/images/icons/call-icon.svg",
   };

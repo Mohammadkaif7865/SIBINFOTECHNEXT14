@@ -82,7 +82,7 @@ const MumbaiSeo = () => {
       d: "We are in the top 3% of Google partner agencies in India. That status is earned on client performance and retention, not paid for.",
     },
     {
-      t: "20+ years operating in the Mumbai market",
+      t: "Operating in the Mumbai market since 2005",
       d: "We have watched this city's search landscape change through every core update since 2005, across every major Mumbai industry vertical.",
     },
     {

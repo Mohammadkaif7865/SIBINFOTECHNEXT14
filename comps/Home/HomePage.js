@@ -31,7 +31,7 @@ const HomePage = () => {
     {
       title: "Proven Expertise & Experience",
       description:
-        "With nearly 20 years in the industry, we help startups, SMEs, & enterprises increase visibility, engagement, & ROI.",
+        "Since 2005, we have helped startups, SMEs, & enterprises increase visibility, engagement, & ROI.",
     },
     {
       title: "Google Premier Partner Agency",
@@ -194,7 +194,7 @@ const HomePage = () => {
       'Guaranteed Visibility Through <span class="text_red"> Our Digital Marketing Services</span>',
     contentParagraphs: [
       `<strong> SIB Infotech</strong> is a <strong>leading digital marketing agency in India</strong>, with offices in Mumbai and New Delhi. As a Google Premier Partner, we specialize in <strong>SEO services, PPC management, social media marketing, website design, graphic design, and branding. Our expertise helps businesses in India, the US, the UK, Canada, Australia </strong>, and beyond boost online visibility, engagement, and conversions while delivering measurable ROI.`,
-      `<b> With 20+ years of experience</b>, we leverage AI-driven marketing strategies, data analytics, and result-oriented campaigns to maximize growth. Whether you're a startup or an enterprise, our customized digital marketing solutions ensure higher rankings, increased traffic, and improved lead generation to help you stay ahead of the competition.`,
+      `<b> Since 2005</b>, we have leveraged AI-driven marketing strategies, data analytics, and result-oriented campaigns to maximize growth. Whether you're a startup or an enterprise, our customized digital marketing solutions ensure higher rankings, increased traffic, and improved lead generation to help you stay ahead of the competition.`,
     ],
     image1: {
       src: "/assets/images/aboout-3.webp",
@@ -202,10 +202,12 @@ const HomePage = () => {
     image2: {
       src: "/assets/images/about-3-2.webp",
     },
+    image1Alt: "SIB Infotech office and workspace environment",
+    image2Alt: "SIB Infotech team collaborating in a professional work environment",
     buttonText: "Let's Grow Your Business?",
     buttonLink: "/contact",
     phoneNumber: "+919222260000",
-    phoneDisplay: "+91 92222-60000",
+    phoneDisplay: "+91 92222 60000",
     phoneHelpText: "Need Help",
     callIcon: "/assets/images/icons/call-icon.svg",
   };
@@ -219,7 +221,7 @@ const HomePage = () => {
       id: "faq16",
       question:
         "What makes SIB Infotech different from other digital agencies?",
-      answer: `<div className="accordion-body"><p>With 19+ years of experience, a team of certified professionals, and a proven track record with over 7,000 clients worldwide, we deliver result-driven and cost-effective solutions tailored to your business goals.</p></div>`,
+      answer: `<div className="accordion-body"><p>Operating since 2005 with a team of certified professionals and a proven track record with over 7,000 clients worldwide, we deliver result-driven and cost-effective solutions tailored to your business goals.</p></div>`,
     },
     {
       id: "faq17",
@@ -239,7 +241,7 @@ const HomePage = () => {
     {
       id: "faq20",
       question: "How can I find the best digital marketing agency in India?",
-      answer: `<div className="accordion-body"><p>Look for a digital marketing agency in India with a strong track record, verified client testimonials, industry certifications, and transparency in reporting. SIB Infotech stands out with 19+ years of experience and thousands of successful campaigns.</p></div>`,
+      answer: `<div className="accordion-body"><p>Look for a digital marketing agency in India with a strong track record, verified client testimonials, industry certifications, and transparency in reporting. SIB Infotech stands out with experience since 2005 and thousands of successful campaigns.</p></div>`,
     },
     {
       id: "faq21",
@@ -275,7 +277,7 @@ const HomePage = () => {
     {
       id: "faq27",
       question: "Can you guarantee results from digital marketing?",
-      answer: `<div className="accordion-body"><p>While no agency can guarantee specific rankings or results, we use proven, data-driven strategies backed by 20+ years of experience to consistently deliver high-performance outcomes for our clients.</p></div>`,
+      answer: `<div className="accordion-body"><p>While no agency can guarantee specific rankings or results, we use proven, data-driven strategies refined since 2005 to consistently deliver high-performance outcomes for our clients.</p></div>`,
     },
     {
       id: "faq28",

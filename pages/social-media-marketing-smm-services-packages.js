@@ -152,7 +152,7 @@ export default function SocialMediaMarketingSMMServicesPackages() {
                     <br />
                     CONVERSIONS
                   </p>
-                  <Link className="green-btn" href="tel:+91-9222260000">
+                  <Link className="green-btn" href="tel:+919222260000">
                     CALL US NOW
                   </Link>
                 </div>

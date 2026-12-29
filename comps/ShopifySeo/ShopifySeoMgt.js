@@ -94,7 +94,7 @@ const ShopifySeoMgt = () => {
         "Among the top 3% of Google Partners in India, with direct access to Google insights and beta features.",
     },
     {
-      title: "18+ Years of Expertise",
+      title: "Since 2005",
       description:
         "Proven performance across every major algorithm era, from Panda and Penguin through AI Overviews and generative search.",
     },
@@ -126,14 +126,14 @@ const ShopifySeoMgt = () => {
     subHeading: "Platform-Specific SEO That Drives Organic Revenue",
     cardTitle: "Rank on Shopify, Not Just on Google",
     cardDescription:
-      "Shopify's unique URL structures, theme speed limits, and app bloat need platform-native expertise. SIB Infotech combines 18+ years of organic growth strategy with deep Shopify technical knowledge.",
+      "Shopify's unique URL structures, theme speed limits, and app bloat need platform-native expertise. Since 2005, SIB Infotech has combined organic growth strategy with deep Shopify technical knowledge.",
     buttonText: "Get Your Free Shopify SEO Audit",
   };
 
   const rightBoxContent = {
     heading: "The Shopify SEO Agency That Understands the Platform",
     description:
-      "Shopify has specific technical SEO constraints that generic ecommerce SEO agencies do not understand. Our Shopify SEO team combines platform-specific expertise with 18+ years of organic growth strategy to help Indian and international Shopify merchants rank, convert, and grow.",
+      "Shopify has specific technical SEO constraints that generic ecommerce SEO agencies do not understand. Since 2005, our Shopify SEO team has combined platform-specific expertise with organic growth strategy to help Indian and international Shopify merchants rank, convert, and grow.",
   };
 
   const power_data = [
@@ -153,7 +153,7 @@ const ShopifySeoMgt = () => {
         "Among the top 3% of Google Partners in India with direct access to Google insights, AI Overviews intelligence, and beta features.",
     },
     {
-      title: "18+ Years Across Every Algorithm Era",
+      title: "Since 2005",
       description:
         "From Panda and Penguin through Helpful Content and AI Overviews, our methodology has been battle-tested through every major update.",
     },
@@ -246,14 +246,14 @@ const ShopifySeoMgt = () => {
                   className="small_heading fontWeight500 mt-2 text-white"
                   style={{ maxWidth: "85%" }}
                 >
-                  Google Premier Partner | 18+ Years Experience | 850+ Active
+                  Google Premier Partner | Since 2005 | 850+ Active
                   Clients in 40+ Countries
                 </p>
                 <p className="mt-2 mt-lg-3 text-white" style={{ maxWidth: "85%" }}>
                   Shopify has unique technical SEO constraints that generic
                   ecommerce SEO agencies do not understand. SIB Infotech's
                   Shopify SEO team combines platform-specific expertise with
-                  18+ years of organic growth strategy to help Indian and
+                  organic growth strategy since 2005 to help Indian and
                   international Shopify merchants rank, convert, and grow.
                 </p>
                 <div className="mt-4">
@@ -351,7 +351,7 @@ const ShopifySeoMgt = () => {
                     in India.
                   </li>
                   <li className="mb-3">
-                    <strong>18+ Years Experience:</strong> Battle-tested
+                    <strong>Since 2005:</strong> Battle-tested
                     strategies across every algorithm era.
                   </li>
                 </ul>
@@ -563,10 +563,10 @@ const ShopifySeoMgt = () => {
                   Shopify Store for Free
                 </Link>
                 <Link
-                  href="tel:+912226057575"
+                  href="tel:+919222260000"
                   className="btnThemewhiteBorder"
                 >
-                  <i className="fa-solid fa-phone me-2"></i> +91 22 2605 7575
+                  <i className="fa-solid fa-phone me-2"></i> +91 92222 60000
                 </Link>
               </div>
               <p className="customText mt-4 mb-0">
@@ -610,7 +610,7 @@ const ShopifySeoMgt = () => {
           {
             title: "SEO Company in Mumbai",
             description:
-              "Our flagship SEO service. Google Premier Partner, 20+ years, ranking Mumbai businesses since 2005.",
+              "Our flagship SEO service. Google Premier Partner, helping Mumbai businesses rank since 2005.",
             href: "/seo-company-mumbai",
           },
           {

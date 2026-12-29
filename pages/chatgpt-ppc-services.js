@@ -263,7 +263,7 @@ export default function ChatgptPpcServices() {
 
   const whyChooseSib = [
     {
-      title: "18+ Years of Real PPC Experience",
+      title: "Since 2005",
       text: "PPC has changed dramatically over the years. Platforms have evolved, bidding strategies have shifted and audience targeting has become more complex. SIB Infotech has been through every change and adapted every time. That experience is something no new agency can replicate overnight.",
       icon: "fa-solid fa-medal",
     },
@@ -529,8 +529,8 @@ export default function ChatgptPpcServices() {
               </p>
 
               <p className="textGrey mb-4">
-                As a Google Premier Partner with 18+ years of hands-on PPC
-                experience, we combine the intelligence of ChatGPT with proven
+                As a Google Premier Partner with hands-on PPC experience since 2005,
+                we combine the intelligence of ChatGPT with proven
                 paid advertising expertise. Whether you are running Google Ads,
                 Meta Ads or any other paid platform, our AI-assisted Google Ads
                 strategy is built around one goal and getting you more
@@ -903,8 +903,8 @@ export default function ChatgptPpcServices() {
 
               <p className="title mb-3">
                 SIB Infotech&apos;s ChatGPT PPC Services are built to change
-                that. As a Google Premier Partner with 18+ years of PPC
-                expertise and a proven AI-powered approach, we know exactly what
+                that. As a Google Premier Partner with PPC experience since 2005
+                and a proven AI-powered approach, we know exactly what
                 it takes to get your campaigns performing at their best and
                 delivering results that actually grow your business.
               </p>

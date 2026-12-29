@@ -9,7 +9,7 @@ const BannerSlider = () => {
       <div className="containerFull">
         <div className="text-center">
           <h1 className="d-inline-block homeBannerText title text-center">
-            India’s Premier <strong>Digital Marketing Agency</strong>
+            Digital Marketing Agency in Mumbai, <strong>Since 2005</strong>
           </h1>
         </div>
 

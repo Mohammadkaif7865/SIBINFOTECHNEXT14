@@ -11,7 +11,7 @@ export default function GeminiSeoService() {
 
       <meta
         name="description"
-        content="Search is evolving & Gemini is leading it. SIB Infotech's Gemini SEO services help your business stay visible, rank higher and get found in AI-powered search. 20+ years experience, Google Premier Partner."
+        content="Search is evolving & Gemini is leading it. SIB Infotech's Gemini SEO services have helped businesses stay visible, rank higher and get found in AI-powered search since 2005. Google Premier Partner."
       />
 
       <meta
@@ -294,8 +294,8 @@ export default function GeminiSeoService() {
 
   const whyChooseSib = [
     {
-      title: "20+ Years of Real SEO Experience",
-      text: "                      SEO has changed dramatically over 20+ years. Algorithms have shifted, strategies have evolved and tools have transformed. SIB Infotech has been through every change and adapted every time. That experience is something no new agency can replicate overnight.",
+      title: "Since 2005",
+      text: "                      SEO has changed dramatically since 2005. Algorithms have shifted, strategies have evolved and tools have transformed. SIB Infotech has been through every change and adapted every time. That experience is something no new agency can replicate overnight.",
       icon: "fa-solid fa-medal",
     },
     {
@@ -599,8 +599,8 @@ export default function GeminiSeoService() {
                 Unlike other AI tools, Gemini is built directly into
                 Google&apos;s own search, which means businesses that invest in
                 Google Gemini SEO today are the ones that will dominate search
-                results tomorrow. As a trusted Gemini SEO Agency with 20+ years
-                of experience, we know exactly how to position your content
+                results tomorrow. As a trusted Gemini SEO Agency operating since 2005,
+                we know exactly how to position your content
                 where it matters most.
               </p>
 
@@ -1064,8 +1064,8 @@ export default function GeminiSeoService() {
 
               <p className="title mb-3">
                 SIB Infotech&apos;s Gemini SEO Services are built to change
-                that. As a Google Premier Partner with 20+ years of SEO
-                expertise and a proven AI-powered approach, we know exactly what
+                that. As a Google Premier Partner with SEO experience since 2005
+                and a proven AI-powered approach, we know exactly what
                 it takes to get your business ranking on Google and cited in
                 AI-generated answers.
               </p>

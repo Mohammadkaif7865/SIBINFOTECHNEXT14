@@ -42,7 +42,7 @@ const OurPeople = () => {
                 width={500}
                 height={400}
                 src="/assets/images/sib-team.webp"
-                alt=""
+                alt="SIB Infotech digital marketing team working together"
               />
             </div>
           </div>

@@ -39,7 +39,7 @@ const Why = () => {
                   <div className="col-lg-6">
                     <ul className="ps-0 list-unstyled">
                       <li className="mb-2"><strong>Google Premier Partner</strong> (Top 3% Tier)</li>
-                      <li className="mb-2"><strong>18+ Years Track Record</strong> (Since 2005)</li>
+                      <li className="mb-2"><strong>Since 2005</strong></li>
                       <li className="mb-2"><strong>1,000+ Brands Ranked</strong> in 40+ Countries</li>
                     </ul>
                   </div>

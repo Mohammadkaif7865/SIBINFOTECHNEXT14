@@ -105,7 +105,7 @@ export default function DigitalMarketingServices() {
         name: "Why is SIB Infotech rated the best digital marketing company in India?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "SIB Infotech is recognized among the best digital marketing companies in India due to our 18+ years of continuous operating excellence, official Google Premier Partner status (placing us in the top 3% of agencies nationwide), and a proven record of ranking over 1,000 brands across 40+ countries. We engineer custom, data-backed customer acquisition funnels that prioritize measurable Return on Investment (ROI) and lower Customer Acquisition Costs (CAC) rather than vanity impressions.",
+          text: "SIB Infotech is recognized among the best digital marketing companies in India due to our continuous operating excellence since 2005, official Google Premier Partner status (placing us in the top 3% of agencies nationwide), and a proven record of ranking over 1,000 brands across 40+ countries. We engineer custom, data-backed customer acquisition funnels that prioritize measurable Return on Investment (ROI) and lower Customer Acquisition Costs (CAC) rather than vanity impressions.",
         },
       },
       {
@@ -185,18 +185,18 @@ export default function DigitalMarketingServices() {
 
   const metaTags = (
     <>
-      <title>Digital Marketing Services India | #1 Digital Marketing Company in India | SIB Infotech</title>
+      <title>Digital Marketing Services in India | SIB Infotech</title>
       <meta name="description" content="Looking for the top digital marketing company in India? SIB Infotech offers full-suite digital marketing services in India — SEO, PPC, Google Ads, SMM, and ROI solutions for businesses across Mumbai & Delhi. Free audit!" />
       <meta name="keywords" content="digital marketing company in india, digital marketing services india, digital marketing firms in india, digital marketing business in india, digital marketing company india, best digital marketing company in india, digital marketing services in india, top digital marketing services in india, best digital marketing services in india, digital marketing solutions india, digital marketing firm in india, best digital marketing services company in india, digital marketing agency mumbai, online marketing services india" />
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://www.sibinfotech.com/digital-marketing-services" />
-      <meta property="og:title" content="Digital Marketing Services India | #1 Digital Marketing Company in India | SIB Infotech" />
+      <meta property="og:title" content="Digital Marketing Services in India | SIB Infotech" />
       <meta property="og:description" content="Looking for the top digital marketing company in India? SIB Infotech offers full-suite digital marketing services in India — SEO, PPC, Google Ads, SMM, and ROI solutions for businesses across Mumbai & Delhi. Free audit!" />
       <meta property="og:image" content="https://www.sibinfotech.com/assets/og/digital-marketing-services.webp" />
 
       <meta property="twitter:card" content="summary_large_image" />
       <meta property="twitter:url" content="https://www.sibinfotech.com/digital-marketing-services" />
-      <meta property="twitter:title" content="Digital Marketing Services India | #1 Digital Marketing Company in India | SIB Infotech" />
+      <meta property="twitter:title" content="Digital Marketing Services in India | SIB Infotech" />
       <meta property="twitter:description" content="Looking for the top digital marketing company in India? SIB Infotech offers full-suite digital marketing services in India — SEO, PPC, Google Ads, SMM, and ROI solutions." />
       <meta property="twitter:image" content="https://www.sibinfotech.com/assets/og/digital-marketing-services.webp" />
       <BreadcrumbSchema

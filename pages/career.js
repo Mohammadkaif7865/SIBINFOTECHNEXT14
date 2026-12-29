@@ -71,7 +71,7 @@ export default function Career() {
                 <div className="mt-4">
                   <Link href="#requestQuote">
                     <span className="btnThemeRed me-3">
-                      <i className="fa fa-phone"></i> +91-9873477401
+                      <i className="fa fa-phone"></i> +91 92222 60000
                     </span>
                   </Link>
                   <Link href="/apply-now">

@@ -68,11 +68,11 @@ export default function WhatsappMarketing() {
               name: "SIB Infotech",
               url: "https://www.sibinfotech.com",
               logo: "https://www.sibinfotech.com/images/logo.webp",
-              telephone: "+91-92222-60000",
+              telephone: "+91 92222 60000",
               address: {
                 "@type": "PostalAddress",
                 streetAddress:
-                  "107, Orbit Premises, Mindspace Near Inorbit Mall, Malad West",
+                  "107, Orbit Premises, Mindspace, Near Inorbit Mall, Malad West",
                 addressLocality: "Mumbai",
                 addressRegion: "Maharashtra",
                 postalCode: "400064",

@@ -74,7 +74,7 @@ web portal development services,web portal development service,offshore web port
                 "@type": "ImageObject",
                 url: "https://www.sibinfotech.com/_next/image?url=%2Fassets%2Fimages%2Flogo%20(1).webp&w=3840&q=100",
               },
-              telephone: "+91-9222260000",
+              telephone: "+91 92222 60000",
               address: {
                 "@type": "PostalAddress",
                 streetAddress:

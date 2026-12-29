@@ -162,10 +162,10 @@ export default function SearchEngineOptimizationServices() {
         type="image/webp"
         fetchPriority="high"
       />
-      <title>SEO Services In Mumbai | Best Seo Company in Mumbai</title>
+      <title>SEO Company in Mumbai Since 2005 | SIB Infotech</title>
       <meta
         name="description"
-        content="SEO company in Mumbai since 2005. SIB Infotech is a Google Premier Partner SEO agency offering best SEO services in Mumbai. Get a free audit."
+        content="SEO company in Malad West, Mumbai, since 2005. Local SEO, technical SEO, content and AI search (AEO and GEO). Google Partner. Get a free SEO audit."
       />
       <meta
         name="keywords"
@@ -179,11 +179,11 @@ export default function SearchEngineOptimizationServices() {
       />
       <meta
         property="og:title"
-        content="Top SEO Company in Mumbai | Best SEO Agency &amp; SEO Services | SIB Infotech"
+        content="SEO Company in Mumbai Since 2005 | SIB Infotech"
       />
       <meta
         property="og:description"
-        content="SIB Infotech is a top SEO company in Mumbai offering result-driven SEO services in Mumbai since 2005. Google Premier Partner SEO agency in Mumbai with 20+ years experience and 1000+ brands ranked. Serving Andheri, Bandra, BKC, Malad, Powai, Lower Parel & Navi Mumbai. Free SEO audit, no lock-in contracts."
+        content="SEO company in Malad West, Mumbai, since 2005. Local SEO, technical SEO, content and AI search (AEO and GEO). Google Partner. Get a free SEO audit."
       />
       <meta
         property="og:image"
@@ -197,11 +197,11 @@ export default function SearchEngineOptimizationServices() {
       />
       <meta
         property="twitter:title"
-        content="Top SEO Company in Mumbai | Best SEO Agency &amp; SEO Services | SIB Infotech"
+        content="SEO Company in Mumbai Since 2005 | SIB Infotech"
       />
       <meta
         property="twitter:description"
-        content="SIB Infotech is a top SEO company in Mumbai offering result-driven SEO services in Mumbai since 2005. Google Premier Partner SEO agency in Mumbai with 20+ years experience and 1000+ brands ranked. Serving Andheri, Bandra, BKC, Malad, Powai, Lower Parel & Navi Mumbai. Free SEO audit, no lock-in contracts."
+        content="SEO company in Malad West, Mumbai, since 2005. Local SEO, technical SEO, content and AI search (AEO and GEO). Google Partner. Get a free SEO audit."
       />
       <meta
         property="twitter:image"

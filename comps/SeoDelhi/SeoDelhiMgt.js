@@ -63,7 +63,7 @@ const SeoDelhiMgt = () => {
       description: "Ranked among the top 3% of Google Partners in India with direct access to beta features.",
     },
     {
-      title: "18+ Years of SEO Expertise",
+      title: "Since 2005",
       description: "Battle-tested through Panda, Penguin, Helpful Content, and AI Overview updates.",
     },
     {
@@ -97,7 +97,7 @@ const SeoDelhiMgt = () => {
   const rightBoxContent = {
     heading: "SEO Company in Delhi NCR with a Local Office and Proven Results",
     description:
-      "Delhi NCR is one of India's most competitive commercial markets, spanning Delhi, Gurgaon, Noida, Faridabad, and Ghaziabad. SIB Infotech combines local Delhi office presence with 18+ years of enterprise SEO expertise.",
+      "Delhi NCR is one of India's most competitive commercial markets, spanning Delhi, Gurgaon, Noida, Faridabad, and Ghaziabad. Since 2005, SIB Infotech has combined local Delhi office presence with enterprise SEO expertise.",
   };
 
   const power_data = [
@@ -107,7 +107,7 @@ const SeoDelhiMgt = () => {
         "Earned through certified performance, verified ad spend management, and consistent client results — placing SIB Infotech in the top 3% of all Google Partners in India.",
     },
     {
-      title: "18+ Years of Search Engine Optimization Expertise",
+      title: "Since 2005",
       description:
         "From keyword-based optimization to AI Overviews and GEO in 2026 — SIB Infotech has adapted through every major Google algorithm update.",
     },
@@ -201,10 +201,10 @@ const SeoDelhiMgt = () => {
                   <span className="text_red fontWeight700">Delhi NCR</span> with a Local Office and Proven Results
                 </h1>
                 <p className="small_heading fontWeight500 mt-2 text-white" style={{ maxWidth: "85%" }}>
-                  Google Premier Partner | Delhi Office in Tagore Garden | 18+ Years Experience
+                  Google Premier Partner | Delhi Office in Tagore Garden | Since 2005
                 </p>
                 <p className="mt-2 mt-lg-3 text-white" style={{ maxWidth: "85%" }}>
-                  SIB Infotech is a Google Premier Partner digital marketing agency with 18+ years of experience. We help Delhi businesses achieve page-1 Google rankings, generate qualified leads, and grow revenue through data-driven SEO strategies tailored to the Delhi market.
+                  SIB Infotech is a Google Premier Partner digital marketing agency operating since 2005. We help Delhi businesses achieve page-1 Google rankings, generate qualified leads, and grow revenue through data-driven SEO strategies tailored to the Delhi market.
                 </p>
                 <div className="mt-4">
                   <Link href="/contact-us" className="btnThemeRed me-3">
@@ -266,7 +266,7 @@ const SeoDelhiMgt = () => {
                 <span className="text_red">Competitive Market</span>
               </h2>
               <p className="customText mt-3">
-                Delhi NCR is one of India's most competitive commercial markets, spanning Delhi, Gurgaon, Noida, Faridabad, and Ghaziabad. Businesses across industries face fierce online competition for Google's first page. SIB Infotech is a Google Premier Partner digital marketing agency with an office in Delhi and 18+ years of experience helping Delhi NCR businesses build lasting organic visibility.
+                Delhi NCR is one of India's most competitive commercial markets, spanning Delhi, Gurgaon, Noida, Faridabad, and Ghaziabad. Businesses across industries face fierce online competition for Google's first page. SIB Infotech is a Google Premier Partner digital marketing agency with an office in Delhi, helping Delhi NCR businesses build lasting organic visibility since 2005.
               </p>
               <p className="customText mt-3">
                 With offices in Mumbai and Delhi and a client base spanning 40+ countries, SIB Infotech brings enterprise-grade SEO expertise to businesses of every size in Delhi. Whether you are a startup in Delhi's thriving manufacturing, retail, and services ecosystem or an established brand looking to dominate local search, our team delivers measurable, durable rankings.
@@ -285,7 +285,7 @@ const SeoDelhiMgt = () => {
                     <strong>Google Premier Partner:</strong> Top 3% agency tier in India.
                   </li>
                   <li className="mb-3">
-                    <strong>18+ Years Experience:</strong> Battle-tested strategies.
+                    <strong>Since 2005:</strong> Battle-tested strategies.
                   </li>
                   <li className="mb-3">
                     <strong>Full-Funnel SEO & GEO:</strong> Standard search & AI Overviews.
@@ -306,7 +306,7 @@ const SeoDelhiMgt = () => {
                 Why Delhi Businesses Need <span className="text_red">SEO in 2026</span>
               </h2>
               <p className="customText mt-3">
-                Delhi NCR is home to a vast concentration of enterprises, SMEs, e-commerce businesses, government contractors, real estate developers, and professional services firms. The region's internet-savvy population makes organic search one of the highest-ROI marketing channels available. With SIB Infotech's Delhi office, clients receive local account management combined with the full capabilities of an 18-year-old national agency.
+                Delhi NCR is home to a vast concentration of enterprises, SMEs, e-commerce businesses, government contractors, real estate developers, and professional services firms. The region's internet-savvy population makes organic search one of the highest-ROI marketing channels available. With SIB Infotech's Delhi office, clients receive local account management combined with the full capabilities of a national agency operating since 2005.
               </p>
               <p className="customText mt-2">
                 Search behaviour in Delhi has shifted dramatically. Over 78% of consumers research a business online before making a purchase decision. Businesses that rank on page 1 of Google capture more than 90% of clicks.
@@ -470,7 +470,7 @@ const SeoDelhiMgt = () => {
           {
             title: "SEO Company in Mumbai",
             description:
-              "Our flagship SEO service. Google Premier Partner, 20+ years, ranking Mumbai businesses since 2005.",
+              "Our flagship SEO service. Google Premier Partner, helping Mumbai businesses rank since 2005.",
             href: "/seo-company-mumbai",
           },
           {

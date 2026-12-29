@@ -291,7 +291,7 @@ export default function PrivacyPolicy() {
               </Link>
             </p>
             <p>
-              <Link href="tel:+91-922222-60000">+91-922222-60000</Link>
+              <Link href="tel:+919222260000">+91 92222 60000</Link>
             </p>
           </div>
         </div>

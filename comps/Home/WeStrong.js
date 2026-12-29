@@ -56,7 +56,7 @@ const WeStrong = () => {
                 width={400}
                 height={300}
                 src={"/assets/images/party-img.webp"}
-                alt=""
+                alt="SIB Infotech team celebrating together at an office event"
                 quality={100}
               />
             </div>

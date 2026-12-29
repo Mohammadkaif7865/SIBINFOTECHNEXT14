@@ -19,7 +19,7 @@ const HeroDigitalMarketing = () => {
                   ⭐ Google Premier Partner (Top 3% Agency)
                 </span>
                 <h1 className="heading fontWeight700 text-white fontHeading">
-                  Best Digital Marketing Company in India{" "}
+                  Digital Marketing Services in India
                 </h1>
                 <p className="text-white mt-2 title bulletPoint fw-bold">
                   Delivering sustainable ROI-driven growth
@@ -47,7 +47,7 @@ const HeroDigitalMarketing = () => {
                 <div className="d-flex flex-wrap align-items-center gap-3 mt-4 text-white pt-2">
                   <div className="d-flex align-items-center bg-dark bg-opacity-25 px-3 py-1 rounded-pill border border-white border-opacity-25">
                     <FaAward className="text-warning me-2 fs-5" />
-                    <span className="small"><strong>18+ Years</strong> Track Record</span>
+                    <span className="small"><strong>Since 2005</strong></span>
                   </div>
                   <div className="d-flex align-items-center bg-dark bg-opacity-25 px-3 py-1 rounded-pill border border-white border-opacity-25">
                     <FaChartLine className="text-success me-2 fs-5" />

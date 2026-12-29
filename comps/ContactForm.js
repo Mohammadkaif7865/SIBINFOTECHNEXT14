@@ -260,44 +260,76 @@ export default function ContactForm() {
                 </p>
                 <div className="col-md-6 mt-lg-4 mt-3">
                   <div className="contactItem">
-                    <h4>Business Hours</h4>
-                    <p>
-                      <i className="far fa-clock" aria-hidden="true"></i> Monday
-                      to Saturday : 09:00 – 18:00
-                    </p>
+                    <div className="row align-items-start g-3">
+                      <div className="col-auto">
+                        <div className="contactItemIcon primaryIcon">
+                          <i className="far fa-clock" aria-hidden="true"></i>
+                        </div>
+                      </div>
+                      <div className="col">
+                        <h4>Business Hours</h4>
+                        <p className="mt-2">
+                          Monday to Saturday, 9:00 am to 7:00 pm. Sunday closed
+                        </p>
+                      </div>
+                    </div>
                   </div>
                 </div>
                 <div className="col-md-6  mt-lg-4 mt-3">
                   <div className="contactItem">
-                    <h4>Call Today</h4>
-                    <p>
-                      <i className="fa fa-phone"></i>{" "}
-                      <Link href="tel:+91-9222260000">
-                        <span>+91-92222-60000</span>
-                      </Link>
-                    </p>
+                    <div className="row align-items-start g-3">
+                      <div className="col-auto">
+                        <div className="contactItemIcon primaryIcon">
+                          <i className="fa fa-phone"></i>
+                        </div>
+                      </div>
+                      <div className="col">
+                        <h4>Call Today</h4>
+                        <p className="mt-2">
+                          <Link href="tel:+919222260000">
+                            <span>+91 92222 60000</span>
+                          </Link>
+                        </p>
+                      </div>
+                    </div>
                   </div>
                 </div>
                 <div className="col-md-6 mt-lg-4 mt-3">
                   <div className="contactItem">
-                    <h4>Enquiry/Support</h4>
-                    <p>
-                      <i className="fa fa-envelope"></i>{" "}
-                      <Link href="mailto:contact@sibinfotech.com">
-                        <span>contact@sibinfotech.com</span>
-                      </Link>
-                    </p>
+                    <div className="row align-items-start g-3">
+                      <div className="col-auto">
+                        <div className="contactItemIcon primaryIcon">
+                          <i className="fa fa-envelope"></i>
+                        </div>
+                      </div>
+                      <div className="col">
+                        <h4>Enquiry/Support</h4>
+                        <p className="mt-2">
+                          <Link href="mailto:contact@sibinfotech.com">
+                            <span>contact@sibinfotech.com</span>
+                          </Link>
+                        </p>
+                      </div>
+                    </div>
                   </div>
                 </div>
                 <div className="col-md-6 mt-lg-4 mt-3">
                   <div className="contactItem">
-                    <h4>HR/Job</h4>
-                    <p>
-                      <i className="fa fa-envelope text_primary"></i>{" "}
-                       <Link href="mailto:career@sibinfotech.com">
-                        <span>career@sibinfotech.com</span>
-                      </Link>
-                    </p>
+                    <div className="row align-items-start g-3">
+                      <div className="col-auto">
+                        <div className="contactItemIcon primaryIcon">
+                          <i className="fa fa-envelope text_primary"></i>
+                        </div>
+                      </div>
+                      <div className="col">
+                        <h4>HR/Job</h4>
+                        <p className="mt-2">
+                          <Link href="mailto:career@sibinfotech.com">
+                            <span>career@sibinfotech.com</span>
+                          </Link>
+                        </p>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -310,32 +342,64 @@ export default function ContactForm() {
           <h3 className="fontHeading fontWeight600 sub_heading text-center">
             Our <span className="text_red">Locations</span>
           </h3>
-          <div className="row mt-lg-5 mt-3">
+          <div className="row mt-lg-5 mt-3 gy-4">
             <div className="col-md-6">
+              <div className="contactLocationBox h-100">
               <h4 className="small_heading2 fontWeight700">Mumbai</h4>
+              <p className="mt-2 mb-1">
+                107, Orbit Premises, Mindspace, Near Inorbit Mall, Malad West,
+                Mumbai, Maharashtra 400064
+              </p>
+              <p className="mb-3">
+                <Link
+                  href="https://www.google.com/maps?cid=10831579352190589026"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text_red"
+                >
+                  View on Google Maps
+                </Link>
+              </p>
               <iframe
                 title="Mumbai Office Address"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3768.411526446748!2d72.83122837433645!3d19.17721994878878!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7ce92f56b4ccd%3A0x965180085bc69862!2sSIB%20Infotech!5e0!3m2!1sen!2sin!4v1701172662132!5m2!1sen!2sin"
                 width="100%"
                 height="300"
-                style={{ border: "0" }}
+                style={{ border: "0", width: "100%", display: "block" }}
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
               ></iframe>
+              </div>
             </div>
             <div className="col-md-6">
+              <div className="contactLocationBox h-100">
               <h4 className="small_heading2 fontWeight700">New Delhi</h4>
+              <p className="mt-2 mb-1">
+                First Floor, BF-21, Block BF, Tagore Garden, Tagore Garden
+                Extension, New Delhi, Delhi 110027
+              </p>
+              <p className="mb-3">
+                <Link
+                  href="https://www.google.com/maps?cid=9095562244807528693"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text_red"
+                >
+                  View on Google Maps
+                </Link>
+              </p>
               <iframe
                 title="Delhi Office Address"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.990420950181!2d77.07941511455955!3d28.630049190945325!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d05e1990aeceb%3A0x7e39edabda3510f5!2sSIB%20Infotech!5e0!3m2!1sen!2sin!4v1678532823519!5m2!1sen!2sin"
                 width="100%"
                 height="300"
-                style={{ border: "0" }}
+                style={{ border: "0", width: "100%", display: "block" }}
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
               ></iframe>
+              </div>
             </div>
           </div>
         </div>

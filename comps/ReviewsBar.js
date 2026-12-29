@@ -204,7 +204,7 @@ function ReviewsBar() {
               <div className="row g-4">
                 {visibleReviews.map((t, i) => (
                   <div className="col-lg-6" key={`${activePage}-${i}`}>
-                    <div className="customCard h-100 p-4">
+                    <div className="customCard rb_review_card h-100 p-4">
                       <div className="d-flex align-items-center mb-3">
                         {t.img ? (
                           <div
@@ -247,13 +247,18 @@ function ReviewsBar() {
                           <p className="small mb-0">{t.role}</p>
                         </div>
                       </div>
-                      <div className="starIcontesti mb-3">
-                        <Image
-                          width={100}
-                          height={100}
-                          src="/assets/images/icons/star.svg"
-                          alt="5 Star Rating"
-                        />
+                      <div
+                        className="starIcontesti rb_review_stars mb-3"
+                        role="img"
+                        aria-label="5 Star Rating"
+                      >
+                        {[...Array(5)].map((_, starIndex) => (
+                          <i
+                            className="fa-solid fa-star"
+                            aria-hidden="true"
+                            key={starIndex}
+                          ></i>
+                        ))}
                       </div>
                       <p className="customText">{t.text}</p>
                       <div className="d-flex justify-content-between align-items-center mt-3">

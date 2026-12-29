@@ -713,7 +713,7 @@ const DigitalMarketingGuide = () => {
                 </div>
                 <div>
                   <a href="tel:+919222260000" className="btn btn-danger px-4 py-2 fontWeight600 rounded-pill shadow-sm d-inline-flex align-items-center">
-                    <FaPhoneVolume className="me-2" /> +91-92222-60000
+                    <FaPhoneVolume className="me-2" /> +91 92222 60000
                   </a>
                 </div>
               </div>

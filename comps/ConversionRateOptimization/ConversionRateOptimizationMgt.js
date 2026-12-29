@@ -195,7 +195,7 @@ const ConversionRateOptimizationMgt = () => {
         "Among the top 3% of Google Partners in India, with direct access to Google insights and beta features.",
     },
     {
-      title: "18+ Years of Expertise",
+      title: "Since 2005",
       description:
         "Proven performance across every major algorithm era, from Panda and Penguin through AI Overviews and generative search.",
     },
@@ -227,7 +227,7 @@ const ConversionRateOptimizationMgt = () => {
     subHeading: "Data-Driven CRO That Turns Traffic into Revenue",
     cardTitle: "Turn More of Your Existing Traffic into Revenue",
     cardDescription:
-      "You are already paying to drive traffic to your website. CRO ensures that investment works harder. SIB Infotech combines 18+ years of performance marketing expertise with Hotjar, VWO, and GA4 data to systematically increase the percentage of your visitors who take the action you want.",
+      "You are already paying to drive traffic to your website. CRO ensures that investment works harder. Since 2005, SIB Infotech has combined performance marketing expertise with Hotjar, VWO, and GA4 data to systematically increase the percentage of your visitors who take the action you want.",
     buttonText: "Get Your Free CRO Audit",
   };
 
@@ -254,7 +254,7 @@ const ConversionRateOptimizationMgt = () => {
         "Among the top 3% of Google Partners in India with direct access to Google insights, AI Overviews intelligence, and beta features.",
     },
     {
-      title: "18+ Years of Performance Marketing Expertise",
+      title: "Since 2005",
       description:
         "Our CRO work is informed by deep knowledge of the full digital funnel, from the ad click to the post-conversion experience.",
     },
@@ -364,7 +364,7 @@ const ConversionRateOptimizationMgt = () => {
                   className="small_heading fontWeight500 mt-2 text-white"
                   style={{ maxWidth: "85%" }}
                 >
-                  Google Premier Partner | 18+ Years Experience | 850+ Active
+                  Google Premier Partner | Since 2005 | 850+ Active
                   Clients in 40+ Countries
                 </p>
                 <p className="mt-2 mt-lg-3 text-white" style={{ maxWidth: "85%" }}>
@@ -450,9 +450,9 @@ const ConversionRateOptimizationMgt = () => {
                 optional for growth-focused businesses — it is essential.
               </p>
               <p className="customText mt-3">
-                SIB Infotech is a Google Premier Partner with 18+ years of
-                experience in digital marketing, web design, and performance
-                optimisation. Our CRO service combines rigorous data analysis,
+                SIB Infotech is a Google Premier Partner with experience in
+                digital marketing, web design, and performance optimisation
+                since 2005. Our CRO service combines rigorous data analysis,
                 behavioural research, structured experimentation, and UX
                 expertise to deliver measurable improvements in conversion rate,
                 revenue per visitor, and cost per acquisition.
@@ -840,10 +840,10 @@ const ConversionRateOptimizationMgt = () => {
                   CRO Audit
                 </Link>
                 <Link
-                  href="tel:+912226057575"
+                  href="tel:+919222260000"
                   className="btnThemewhiteBorder"
                 >
-                  <i className="fa-solid fa-phone me-2"></i> +91 22 2605 7575
+                  <i className="fa-solid fa-phone me-2"></i> +91 92222 60000
                 </Link>
               </div>
               <p className="customText mt-4 mb-0">

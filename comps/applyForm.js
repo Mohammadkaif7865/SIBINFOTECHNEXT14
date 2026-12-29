@@ -606,9 +606,9 @@ export default function ApplyForm() {
                   Connect with our HR Department{" "}
                 </p>
                 <div className="mt-4 text-center">
-                  <Link href="tel:+91-9873477401">
+                  <Link href="tel:+919222260000">
                     <span className="btnThemeRed me-3">
-                      <i className="fa fa-phone"></i> +91-9873477401
+                      <i className="fa fa-phone"></i> +91 92222 60000
                     </span>
                   </Link>
                   <Link href="/apply-now">

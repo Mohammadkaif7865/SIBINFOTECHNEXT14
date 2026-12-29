@@ -22,7 +22,7 @@ const WebDevelopment = () => {
     subHeading:
       'Most Trusted <span class="text_red">Web Development Company </span> In India  ',
     contentParagraphs: [
-      `SIB Infotech - Best Website Development Company in India providing web development services since 2005 specializes in all kinds of website development that are compatible with all devices along with the SEO marketing services. With its headquarters in Mumbai and branch offices in New Delhi & New York, our website development services agency with its team of professional developers ensures to meet the expectations of clients with their white-collar skills. Our top web development services in Mumbai, India aim to meet all your digital requirements and provide better outreach to your website through digital marketing services. `,
+      `SIB Infotech - Best Website Development Company in India providing web development services since 2005 specializes in all kinds of website development that are compatible with all devices along with the SEO marketing services. With offices in Mumbai and New Delhi, our website development services agency with its team of professional developers ensures to meet the expectations of clients with their white-collar skills. Our top web development services in Mumbai, India aim to meet all your digital requirements and provide better outreach to your website through digital marketing services. `,
       ` Our top web development services in Mumbai, India aim to meet all your digital requirements and provide better outreach to your website through digital marketing services.`,
     ],
     image1: {
@@ -31,10 +31,12 @@ const WebDevelopment = () => {
     image2: {
       src: "/assets/images/web-dev/web-dev-about.webp",
     },
+    image1Alt: "Web developer writing and editing website code on a computer screen",
+    image2Alt: "HTML and CSS web development technologies displayed on a digital screen",
     buttonText: "Let's Grow Your Business?",
     buttonLink: "/contact",
     phoneNumber: "+919222260000",
-    phoneDisplay: "+91 92222-60000",
+    phoneDisplay: "+91 92222 60000",
     phoneHelpText: "Need Help",
     callIcon: "/assets/images/icons/call-icon.svg",
   };
@@ -204,7 +206,7 @@ const WebDevelopment = () => {
     {
       title: "Proven Track Record",
       description:
-        "With 20+ years in the industry and 1000+ satisfied clients, we are trusted for our consistent delivery of quality, reliability, and innovation.",
+        "Operating since 2005 with 1000+ satisfied clients, we are trusted for our consistent delivery of quality, reliability, and innovation.",
     },
     {
       title: "Complete Digital Solutions",

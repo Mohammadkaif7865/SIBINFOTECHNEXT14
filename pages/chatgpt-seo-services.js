@@ -11,7 +11,7 @@ export default function ChatgptSeoService() {
 
       <meta
         name="description"
-        content="Get higher rankings and more traffic with ChatGPT SEO services by SIB Infotech. 20+ years experience, 850+ clients, Google Premier Partner. Get your free ChatGPT SEO audit today."
+        content="Get higher rankings and more traffic with ChatGPT SEO services by SIB Infotech since 2005. 850+ clients, Google Premier Partner. Get your free ChatGPT SEO audit today."
       />
 
       <meta
@@ -35,7 +35,7 @@ export default function ChatgptSeoService() {
 
       <meta
         property="og:description"
-        content="Get higher rankings and more traffic with ChatGPT SEO services by SIB Infotech. 20+ years experience, 850+ clients. Free audit."
+        content="Get higher rankings and more traffic with ChatGPT SEO services by SIB Infotech since 2005. 850+ clients. Free audit."
       />
 
       <meta
@@ -54,7 +54,7 @@ export default function ChatgptSeoService() {
       />
       <meta
         property="twitter:description"
-        content="Get higher rankings and more traffic with ChatGPT SEO services by SIB Infotech. 20+ years, 850+ clients. Free audit."
+        content="Get higher rankings and more traffic with ChatGPT SEO services by SIB Infotech since 2005. 850+ clients. Free audit."
       />
       <meta
         property="twitter:image"
@@ -172,7 +172,7 @@ export default function ChatgptSeoService() {
     "@context": "https://schema.org",
     "@type": "Service",
     name: "ChatGPT SEO Services",
-    description: "Get higher rankings and more traffic with ChatGPT SEO services by SIB Infotech. 850+ clients. 20+ years of experience. Get your free ChatGPT SEO audit today.",
+    description: "Get higher rankings and more traffic with ChatGPT SEO services by SIB Infotech since 2005. 850+ clients. Get your free ChatGPT SEO audit today.",
     provider: {
       "@type": "Organization",
       "@id": "https://www.sibinfotech.com/#organization",
@@ -287,8 +287,8 @@ export default function ChatgptSeoService() {
   ];
   const whyChooseSib = [
     {
-      title: "20+ Years of Real SEO Experience",
-      text: "                      SEO has changed dramatically over 20+ years. Algorithms have shifted, strategies have evolved and tools have transformed. SIB Infotech has been through every change and adapted every time. That experience is something no new agency can replicate overnight.",
+      title: "Since 2005",
+      text: "                      SEO has changed dramatically since 2005. Algorithms have shifted, strategies have evolved and tools have transformed. SIB Infotech has been through every change and adapted every time. That experience is something no new agency can replicate overnight.",
       icon: "fa-solid fa-medal",
     },
     {
@@ -459,7 +459,7 @@ export default function ChatgptSeoService() {
                 <p className="mt-3 text-white">
                   Struggling to get your business found on Google? SIB
                   Infotech&apos;s ChatGPT SEO services combine the power of AI with
-                  20+ years of real SEO expertise to deliver rankings that last,
+                  real SEO expertise developed since 2005 to deliver rankings that last,
                   traffic that grows and leads that actually convert. Trusted by
                   850+ clients across 40+ countries. Backed by a Google Premier
                   Partner.
@@ -523,7 +523,7 @@ export default function ChatgptSeoService() {
               <p className="textGrey mb-1">
                 At SIB Infotech, we help businesses do exactly that. As a
                 dedicated ChatGPT SEO agency, we combine AI SEO with ChatGPT and
-                20+ years of hands-on experience to deliver real rankings,
+                hands-on experience since 2005 to deliver real rankings,
                 consistent traffic, and leads that actually convert, not just
                 monthly reports that look good on paper.
               </p>
@@ -886,8 +886,8 @@ export default function ChatgptSeoService() {
               <p className="textGrey mb-1">
                 The difference is not just speed. It is the ability to do more,
                 cover more ground, and stay ahead of your competition without
-                multiplying your budget.At SIB Infotech, we combine 20+ years of
-                traditional SEO expertise with AI SEO with ChatGPT to give your
+                multiplying your budget. At SIB Infotech, we combine traditional
+                SEO expertise built since 2005 with AI SEO with ChatGPT to give your
                 business the best of both worlds, proven strategy powered by
                 modern AI.
               </p>

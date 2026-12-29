@@ -67,7 +67,7 @@ export default function ShopifySeoServices() {
       </title>
       <meta
         name="description"
-        content="Expert Shopify SEO in India. Platform-specific SEO for Shopify stores that drives organic revenue. Google Premier Partner. 18+ years experience. Free Shopify SEO audit."
+        content="Expert Shopify SEO in India since 2005. Platform-specific SEO for Shopify stores that drives organic revenue. Google Premier Partner. Free Shopify SEO audit."
       />
       <meta
         name="keywords"
@@ -85,7 +85,7 @@ export default function ShopifySeoServices() {
       />
       <meta
         property="og:description"
-        content="Expert Shopify SEO in India. Platform-specific SEO for Shopify stores that drives organic revenue. Google Premier Partner. 18+ years experience. Free Shopify SEO audit."
+        content="Expert Shopify SEO in India since 2005. Platform-specific SEO for Shopify stores that drives organic revenue. Google Premier Partner. Free Shopify SEO audit."
       />
       <meta
         property="og:image"
@@ -103,7 +103,7 @@ export default function ShopifySeoServices() {
       />
       <meta
         property="twitter:description"
-        content="Expert Shopify SEO in India. Platform-specific SEO for Shopify stores that drives organic revenue. Google Premier Partner. 18+ years experience. Free Shopify SEO audit."
+        content="Expert Shopify SEO in India since 2005. Platform-specific SEO for Shopify stores that drives organic revenue. Google Premier Partner. Free Shopify SEO audit."
       />
       <meta
         property="twitter:image"

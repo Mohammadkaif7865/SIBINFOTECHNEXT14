@@ -11,7 +11,7 @@ export default function PerplexitySeoService() {
 
       <meta
         name="description"
-        content="Rank higher in Perplexity AI search results. SIB Infotech's Perplexity SEO services help you get discovered, build authority and drive traffic from AI search. 20+ years experience, 850+ clients."
+        content="Rank higher in Perplexity AI search results. SIB Infotech's Perplexity SEO services have helped businesses get discovered, build authority and drive traffic from AI search since 2005. 850+ clients."
       />
 
       <meta
@@ -35,7 +35,7 @@ export default function PerplexitySeoService() {
 
       <meta
         property="og:description"
-        content="Rank higher in Perplexity AI search results. SIB Infotech's Perplexity SEO services help you get discovered, build authority and drive traffic from AI search. 20+ years, 850+ clients."
+        content="Rank higher in Perplexity AI search results. SIB Infotech's Perplexity SEO services have helped businesses get discovered, build authority and drive traffic from AI search since 2005. 850+ clients."
       />
 
       <meta
@@ -54,7 +54,7 @@ export default function PerplexitySeoService() {
       />
       <meta
         property="twitter:description"
-        content="Rank higher in Perplexity AI search results. SIB Infotech's Perplexity SEO services help you get discovered in AI search. 20+ years, 850+ clients."
+        content="Rank higher in Perplexity AI search results. SIB Infotech's Perplexity SEO services have helped businesses get discovered in AI search since 2005. 850+ clients."
       />
       <meta
         property="twitter:image"
@@ -276,8 +276,8 @@ export default function PerplexitySeoService() {
 
   const whyChooseSib = [
     {
-      title: "20+ Years of Real SEO Experience",
-      text: "                      SEO has changed dramatically over 20+ years. Algorithms have shifted, strategies have evolved and now AI search is changing everything again. SIB Infotech has been through every change and adapted every time. That experience helps us understand exactly how Perplexity AI discovers, reads and cites content.",
+      title: "Since 2005",
+      text: "                      SEO has changed dramatically since 2005. Algorithms have shifted, strategies have evolved and now AI search is changing everything again. SIB Infotech has been through every change and adapted every time. That experience helps us understand exactly how Perplexity AI discovers, reads and cites content.",
       icon: "fa-solid fa-medal",
     },
     {
@@ -544,7 +544,7 @@ export default function PerplexitySeoService() {
               </p>
 
               <p className="textGrey mb-4">
-                With 20+ years of SEO expertise and a proven approach to AI
+                With SEO expertise since 2005 and a proven approach to AI
                 search, we combine perplexity search optimization with a deep
                 understanding of how AI platforms discover and cite content
                 which is backed by a perplexity seo strategy built for where
@@ -1055,8 +1055,8 @@ export default function PerplexitySeoService() {
 
               <p className="title mb-3">
                 SIB Infotech&apos;s perplexity seo services are built to change
-                that. As a Google Premier Partner with 20+ years of SEO
-                expertise and a proven approach to AI search optimization, we
+                that. As a Google Premier Partner with SEO experience since 2005
+                and a proven approach to AI search optimization, we
                 know exactly what it takes to get your business cited inside
                 Perplexity AI answers and discovered by users who trust what AI
                 recommends.

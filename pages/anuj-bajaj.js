@@ -23,6 +23,7 @@ import {
   FaCode,
   FaDatabase,
   FaCheckCircle,
+  FaLinkedin,
 } from "react-icons/fa";
 import { RiDoubleQuotesL, RiTeamLine } from "react-icons/ri";
 import { MdTrendingUp, MdOutlineTimeline } from "react-icons/md";
@@ -30,7 +31,7 @@ import { MdTrendingUp, MdOutlineTimeline } from "react-icons/md";
 export default function AnujBajajPage() {
   const metaTags = (
     <>
-      <title>Anuj Bajaj – Leading SIB Infotech with the Mindset of a Captain | SIB Infotech</title>
+      <title>Anuj Bajaj – Founder &amp; MD of SIB Infotech</title>
       <meta
         name="description"
         content="Discover how Anuj Bajaj leads SIB Infotech with the discipline, strategic patience, and people-first mindset of a cricket captain. Built on consistency, transparency, and trust."
@@ -80,20 +81,19 @@ export default function AnujBajajPage() {
             mainEntity: {
               "@type": "Person",
               name: "Anuj Bajaj",
-              jobTitle: "Founder & CEO / Managing Director",
+              jobTitle: "Co-founder",
               worksFor: {
                 "@type": "Organization",
                 "@id": "https://www.sibinfotech.com/#organization",
                 name: "SIB Infotech",
-                url: "https://www.sibinfotech.com",
+                url: "https://www.sibinfotech.com/",
               },
               image: "https://www.sibinfotech.com/assets/images/team/anuj-bajaj-sir.webp",
               url: "https://www.sibinfotech.com/anuj-bajaj",
               description:
-                "Anuj Bajaj is the Founder and Leader of SIB Infotech, steering premier digital marketing and technology solutions with a captaincy mindset grounded in consistency, transparency, and human empowerment.",
+                "Anuj Bajaj is the Co-founder of SIB Infotech, a digital marketing agency he co-founded in Mumbai in 2005. He leads strategy for SEO, AEO, GEO and Google Ads for clients in India, the US and the UK, and oversees SIB's white label work for overseas agencies. He writes on AI search and paid ads on the SIB blog.",
               sameAs: [
-                "https://www.linkedin.com/company/sib-infotech/",
-                "https://www.sibinfotech.com/about-us",
+                "https://www.linkedin.com/in/withanujbajaj/",
               ],
             },
           }),
@@ -265,7 +265,7 @@ export default function AnujBajajPage() {
                     <source srcSet="/assets/images/team/anuj-bajaj-sir.webp" />
                     <Image
                       src="/assets/images/team/anuj-bajaj-sir.webp"
-                      alt="Anuj Bajaj - Founder & Leader, SIB Infotech"
+                      alt="Anuj Bajaj - Co-founder, SIB Infotech"
                       width={420}
                       height={480}
                       className="anuj_profile_img"
@@ -273,17 +273,17 @@ export default function AnujBajajPage() {
                     />
                   </picture>
                   <div className="anuj_profile_badge">
-                    <span className="fw-bold">Founder &amp; Managing Director</span>
+                    <span className="fw-bold">Co-founder</span>
                   </div>
                 </div>
                 <div className="anuj_profile_info p-4">
                   <h2 className="sub_heading fontWeight700 text-dark mb-1">Anuj Bajaj</h2>
-                  <p className="text_red fontWeight600 mb-3">Leader &amp; Managing Director, SIB Infotech</p>
+                  <p className="text_red fontWeight600 mb-3">Co-founder</p>
                   <hr className="my-2" />
                   <div className="anuj_quick_facts mt-3">
                     <div className="d-flex align-items-center mb-2">
                       <FaAward className="text_red me-2" />
-                      <span><strong>Experience:</strong> 18+ Years in Digital Excellence</span>
+                      <span><strong>Experience:</strong> Co-founded SIB Infotech in 2005</span>
                     </div>
                     <div className="d-flex align-items-center mb-2">
                       <FaChess className="text_red me-2" />
@@ -294,6 +294,14 @@ export default function AnujBajajPage() {
                       <span><strong>Foundation:</strong> Radical Transparency &amp; Trust</span>
                     </div>
                   </div>
+                  <Link
+                    href="https://www.linkedin.com/in/withanujbajaj/"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text_red fontWeight600 d-inline-flex align-items-center mt-3"
+                  >
+                    <FaLinkedin className="me-2" /> LinkedIn
+                  </Link>
                 </div>
               </div>
             </div>
@@ -312,7 +320,7 @@ export default function AnujBajajPage() {
                   There is a particular kind of quiet that settles over a cricket ground just before a captain sets his field. The crowd doesn&apos;t always notice it, but the players do. It&apos;s the pause where a hundred small decisions — who bowls the next over, where the fielders stand, how much risk the situation allows — get made in the space of a few seconds, based on years of watching the game closely enough to know what it&apos;s actually telling you.
                 </p>
                 <p className="customText mb-3">
-                  <strong>Anuj Bajaj</strong>, the owner and leader of <strong>SIB Infotech</strong>, has spent a good part of his life around that particular kind of quiet. He is fond of cricket — not in the casual, weekend-viewing sense, but in the way that people who genuinely study a sport end up absorbing its logic until it becomes part of how they think.
+                  <strong>Anuj Bajaj</strong>, the Co-founder of <strong>SIB Infotech</strong>, has spent a good part of his life around that particular kind of quiet. He is fond of cricket — not in the casual, weekend-viewing sense, but in the way that people who genuinely study a sport end up absorbing its logic until it becomes part of how they think.
                 </p>
                 <p className="customText mb-4">
                   Ask him about a difficult client situation, a stalled campaign, or a decision about where to invest the team&apos;s energy next quarter, and it isn&apos;t unusual for the conversation to drift, almost without effort, toward the game. Not because he&apos;s reaching for a metaphor to sound clever, but because the two worlds — the cricket field and the digital marketing floor — have started to blur together in his own thinking over time.
@@ -623,17 +631,31 @@ export default function AnujBajajPage() {
             </p>
           </div>
 
-          <div className="row g-4">
-            {leadershipPillars.map((pillar, i) => (
-              <div className="col-md-6 col-lg-4 col-xl-2-4" key={i} style={{ minWidth: "20%" }}>
+          <div className="row g-4 mb-4">
+            {leadershipPillars.slice(0, 2).map((pillar, i) => (
+              <div className="col-md-6 col-lg-6" key={i}>
                 <div className="pillar_card p-4 bg-white rounded-4 shadow-sm border h-100 text-center position-relative overflow-hidden">
                   <span className="pillar_watermark">{pillar.num}</span>
-                  <div className="pillar_icon_box mx-auto mb-3 bg-light rounded-circle d-flex align-items-center justify-content-center" style={{ width: 60, height: 60, fontSize: 24 }}>
+                  <div className="pillar_icon_box mx-auto mb-3 bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style={{ width: 60, height: 60, fontSize: 24 }}>
                     {pillar.icon}
                   </div>
-                  <h4 className="h5 fontWeight700 text-dark mb-1">{pillar.title}</h4>
-                  <p className="text_red small fw-semibold mb-3">{pillar.subtitle}</p>
-                  <p className="text-muted small mb-0">{pillar.desc}</p>
+                  <h4 className="small_heading fontWeight700 text-dark mb-1">{pillar.title}</h4>
+                  <p className="mb-0">{pillar.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="row g-4">
+            {leadershipPillars.slice(2).map((pillar, i) => (
+              <div className="col-md-6 col-lg-4" key={i + 2}>
+                <div className="pillar_card p-4 bg-white rounded-4 shadow-sm border h-100 text-center position-relative overflow-hidden">
+                  <span className="pillar_watermark">{pillar.num}</span>
+                  <div className="pillar_icon_box mx-auto mb-3 bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style={{ width: 60, height: 60, fontSize: 24 }}>
+                    {pillar.icon}
+                  </div>
+                  <h4 className="small_heading fontWeight700 text-dark mb-1">{pillar.title}</h4>
+                  <p className="mb-0">{pillar.desc}</p>
                 </div>
               </div>
             ))}
@@ -788,7 +810,7 @@ export default function AnujBajajPage() {
               &ldquo;The scoreboard, after all, is never the whole story. It&apos;s what happens between the deliveries — the decisions, the recoveries, the quiet consistency — that actually determines how the innings is remembered.&rdquo;
             </h3>
             <p className="fw-bold text-white text-uppercase tracking-wider fs-6 mt-3 mb-4" style={{ letterSpacing: "1.5px" }}>
-              — Anuj Bajaj, Leader &amp; Managing Director, SIB Infotech
+              — Anuj Bajaj, Co-founder, SIB Infotech
             </p>
             <div className="mt-4 d-flex justify-content-center flex-wrap gap-3">
               <Link href="/about-us" className="btnThemewhiteBorder">

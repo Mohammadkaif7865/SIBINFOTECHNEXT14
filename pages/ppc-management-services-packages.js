@@ -79,12 +79,12 @@ export default function PpcManagementServicesPackages() {
           "@type": "Organization",
           "@id": "https://www.sibinfotech.com/#organization",
           "name": "SIB Infotech",
-          "url": "https://www.sibinfotech.com",
+          "url": "https://www.sibinfotech.com/",
           "logo": {
             "@type": "ImageObject",
             "url": "https://www.sibinfotech.com/assets/images/logo.webp"
           },
-          "telephone": "+91-92222-60000",
+          "telephone": "+91 92222 60000",
           "email": "info@sibinfotech.com",
           "address": {
             "@type": "PostalAddress",
@@ -95,9 +95,14 @@ export default function PpcManagementServicesPackages() {
             "addressCountry": "IN"
           },
           "sameAs": [
+            "https://www.linkedin.com/company/sibinfotech/",
             "https://www.facebook.com/sibinfotech",
-            "https://www.linkedin.com/company/sibinfotech",
-            "https://twitter.com/sibinfotech"
+            "https://www.instagram.com/sibinfotech",
+            "https://www.youtube.com/user/sibinfotech",
+            "https://x.com/sibinfotech",
+            "https://clutch.co/profile/sib-infotech",
+            "https://www.google.com/maps?cid=10831579352190589026",
+            "https://www.google.com/maps?cid=9095562244807528693"
           ]
         },
         {
@@ -115,7 +120,7 @@ export default function PpcManagementServicesPackages() {
         {
           "@type": "WebSite",
           "@id": "https://www.sibinfotech.com/#website",
-          "url": "https://www.sibinfotech.com",
+          "url": "https://www.sibinfotech.com/",
           "name": "SIB Infotech",
           "publisher": {
             "@id": "https://www.sibinfotech.com/#organization"
@@ -245,7 +250,7 @@ export default function PpcManagementServicesPackages() {
                   </p>
                   <Link
                     className="green-btn"
-                    href="tel:+91-9222260000"
+                    href="tel:+919222260000"
                     target="_blank"
                   >
                     CALL US NOW
